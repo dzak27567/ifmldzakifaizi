@@ -78,10 +78,6 @@
             <annotations text="required"/>
             <subViewComponentParts xsi:type="ext:IFMLSlot" id="_3bz1Vl9AEfG2woV45ZWesg" name="attended"/>
           </viewComponentParts>
-          <viewComponentParts xsi:type="ext:SimpleField" id="_3bz1V19AEfG2woV45ZWesg" name="Attendeeid">
-            <annotations text="required"/>
-            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_3bz1WF9AEfG2woV45ZWesg" name="attendeeId"/>
-          </viewComponentParts>
           <viewComponentParts xsi:type="core:DataBinding" id="_shOOsF9OEfGS5otshD36jw" name="Attendee List Data" uniformResourceIdentifier="call/attendeemanagement/list">
             <subViewComponentParts xsi:type="ext:SelectionField" id="_2yY8gF9OEfGS5otshD36jw" name="Attendee Id">
               <subViewComponentParts xsi:type="ext:IFMLSlot" id="_Rh_ysF9PEfGS5otshD36jw" name="attendeeId"/>

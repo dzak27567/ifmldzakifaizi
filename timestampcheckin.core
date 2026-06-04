@@ -92,8 +92,8 @@
               <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
             </outInteractionFlows>
           </viewElementEvents>
-          <viewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_3u03-V9AEfG2woV45ZWesg" name="Timestamp">
-            <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="_3u03-l9AEfG2woV45ZWesg" name="timestamp"/>
+          <viewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_nkfe0GAmEfGoR9OYUPLRbA" name="Timestamp">
+            <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="_olzK0GAmEfGoR9OYUPLRbA" name="timestamp"/>
           </viewComponentParts>
           <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0"/>
         </viewElements>

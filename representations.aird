@@ -23,14 +23,14 @@
     <semanticResources>main.core</semanticResources>
     <ownedViews xmi:type="viewpoint:DView" uid="_778B2EC0D9E5737A1313">
       <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']"/>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_85KO0F9AEfG2woV45ZWesg" name="timestampcheckin" repPath="#_849agF9AEfG2woV45ZWesg" changeId="1780562799449">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_85KO0F9AEfG2woV45ZWesg" name="timestampcheckin" repPath="#_849agF9AEfG2woV45ZWesg" changeId="1780585488489">
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']"/>
         <target xmi:type="core:IFMLModel" href="timestampcheckin.core#/"/>
       </ownedRepresentationDescriptors>
       <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_-gCGAF9AEfG2woV45ZWesg" name="main" repPath="#_-gBe8F9AEfG2woV45ZWesg" changeId="1780494963661">
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']"/>
       </ownedRepresentationDescriptors>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_Cd_JUF9BEfG2woV45ZWesg" name="checkin" repPath="#_Cd-iQF9BEfG2woV45ZWesg" changeId="1780558352820">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_Cd_JUF9BEfG2woV45ZWesg" name="checkin" repPath="#_Cd-iQF9BEfG2woV45ZWesg" changeId="1780580015960">
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']"/>
         <target xmi:type="core:IFMLModel" href="checkin.core#/"/>
       </ownedRepresentationDescriptors>
@@ -38,7 +38,7 @@
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']"/>
         <target xmi:type="core:IFMLModel" href="report.core#/"/>
       </ownedRepresentationDescriptors>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_F7xe0F9BEfG2woV45ZWesg" name="priorityreport" repPath="#_F7w3wF9BEfG2woV45ZWesg" changeId="1780560256748">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_F7xe0F9BEfG2woV45ZWesg" name="priorityreport" repPath="#_F7w3wF9BEfG2woV45ZWesg" changeId="1780581471490">
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']"/>
         <target xmi:type="core:IFMLModel" href="priorityreport.core#/"/>
       </ownedRepresentationDescriptors>
@@ -120,17 +120,6 @@
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_8-_xHV9AEfG2woV45ZWesg" fontName=".AppleSystemUIFont"/>
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8-_xHl9AEfG2woV45ZWesg" x="700" width="80" height="80"/>
-        </children>
-        <children xmi:type="notation:Node" xmi:id="_8-_xIV9AEfG2woV45ZWesg" type="2001" element="_87qwRF9AEfG2woV45ZWesg">
-          <children xmi:type="notation:Node" xmi:id="_8-_xJF9AEfG2woV45ZWesg" type="5002">
-            <layoutConstraint xmi:type="notation:Location" xmi:id="_8-_xJV9AEfG2woV45ZWesg" y="5"/>
-          </children>
-          <children xmi:type="notation:Node" xmi:id="_8_LXUl9AEfG2woV45ZWesg" type="3013" element="_87qwRV9AEfG2woV45ZWesg">
-            <styles xmi:type="notation:ShapeStyle" xmi:id="_8_LXU19AEfG2woV45ZWesg" fontName=".AppleSystemUIFont"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8_LXVF9AEfG2woV45ZWesg"/>
-          </children>
-          <styles xmi:type="notation:ShapeStyle" xmi:id="_8-_xIl9AEfG2woV45ZWesg" fontName=".AppleSystemUIFont"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8-_xI19AEfG2woV45ZWesg" x="840" width="80" height="80"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_8-_xJl9AEfG2woV45ZWesg" type="2001" element="_87qwR19AEfG2woV45ZWesg">
           <children xmi:type="notation:Node" xmi:id="_8_AYIF9AEfG2woV45ZWesg" type="5002">
@@ -1650,23 +1639,23 @@
                 <children xmi:type="notation:Node" xmi:id="_8_eSSF9AEfG2woV45ZWesg" type="3008" element="_89Yngl9AEfG2woV45ZWesg">
                   <children xmi:type="notation:Node" xmi:id="_8_eSS19AEfG2woV45ZWesg" type="5005"/>
                   <children xmi:type="notation:Node" xmi:id="_8_eSTF9AEfG2woV45ZWesg" type="7002">
-                    <children xmi:type="notation:Node" xmi:id="_8_fgUF9AEfG2woV45ZWesg" type="3008" element="_89gjUF9AEfG2woV45ZWesg">
-                      <children xmi:type="notation:Node" xmi:id="_8_fgU19AEfG2woV45ZWesg" type="5005"/>
-                      <children xmi:type="notation:Node" xmi:id="_8_fgVF9AEfG2woV45ZWesg" type="7002">
-                        <children xmi:type="notation:Node" xmi:id="_8_fgV19AEfG2woV45ZWesg" type="3008" element="_89iYgF9AEfG2woV45ZWesg">
-                          <children xmi:type="notation:Node" xmi:id="_8_fgWl9AEfG2woV45ZWesg" type="5005"/>
-                          <children xmi:type="notation:Node" xmi:id="_8_fgW19AEfG2woV45ZWesg" type="7002">
-                            <styles xmi:type="notation:SortingStyle" xmi:id="_8_fgXF9AEfG2woV45ZWesg"/>
-                            <styles xmi:type="notation:FilteringStyle" xmi:id="_8_fgXV9AEfG2woV45ZWesg"/>
+                    <children xmi:type="notation:Node" xmi:id="_npTGUGAmEfGoR9OYUPLRbA" type="3008" element="_nkthQGAmEfGoR9OYUPLRbA">
+                      <children xmi:type="notation:Node" xmi:id="_npTGU2AmEfGoR9OYUPLRbA" type="5005"/>
+                      <children xmi:type="notation:Node" xmi:id="_npTtYGAmEfGoR9OYUPLRbA" type="7002">
+                        <children xmi:type="notation:Node" xmi:id="_ooqRkGAmEfGoR9OYUPLRbA" type="3008" element="_ol0Y8GAmEfGoR9OYUPLRbA">
+                          <children xmi:type="notation:Node" xmi:id="_ooq4oWAmEfGoR9OYUPLRbA" type="5005"/>
+                          <children xmi:type="notation:Node" xmi:id="_ooq4omAmEfGoR9OYUPLRbA" type="7002">
+                            <styles xmi:type="notation:SortingStyle" xmi:id="_ooq4o2AmEfGoR9OYUPLRbA"/>
+                            <styles xmi:type="notation:FilteringStyle" xmi:id="_ooq4pGAmEfGoR9OYUPLRbA"/>
                           </children>
-                          <styles xmi:type="notation:ShapeStyle" xmi:id="_8_fgWF9AEfG2woV45ZWesg" fontName=".AppleSystemUIFont" fontHeight="8"/>
-                          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8_fgWV9AEfG2woV45ZWesg" x="31" y="30"/>
+                          <styles xmi:type="notation:ShapeStyle" xmi:id="_ooqRkWAmEfGoR9OYUPLRbA" fontName=".AppleSystemUIFont"/>
+                          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ooq4oGAmEfGoR9OYUPLRbA" x="7" y="18" width="121" height="25"/>
                         </children>
-                        <styles xmi:type="notation:SortingStyle" xmi:id="_8_fgVV9AEfG2woV45ZWesg"/>
-                        <styles xmi:type="notation:FilteringStyle" xmi:id="_8_fgVl9AEfG2woV45ZWesg"/>
+                        <styles xmi:type="notation:SortingStyle" xmi:id="_npTtYWAmEfGoR9OYUPLRbA"/>
+                        <styles xmi:type="notation:FilteringStyle" xmi:id="_npTtYmAmEfGoR9OYUPLRbA"/>
                       </children>
-                      <styles xmi:type="notation:ShapeStyle" xmi:id="_8_fgUV9AEfG2woV45ZWesg" fontName=".AppleSystemUIFont" fontHeight="8"/>
-                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8_fgUl9AEfG2woV45ZWesg" x="31" y="29"/>
+                      <styles xmi:type="notation:ShapeStyle" xmi:id="_npTGUWAmEfGoR9OYUPLRbA" fontName=".AppleSystemUIFont"/>
+                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_npTGUmAmEfGoR9OYUPLRbA" x="35" y="16" width="157" height="61"/>
                     </children>
                     <styles xmi:type="notation:SortingStyle" xmi:id="_8_eSTV9AEfG2woV45ZWesg"/>
                     <styles xmi:type="notation:FilteringStyle" xmi:id="_8_eSTl9AEfG2woV45ZWesg"/>
@@ -2239,14 +2228,6 @@
       <target xmi:type="core:Annotation" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.0/@annotations.0"/>
       <semanticElements xmi:type="core:Annotation" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.0/@annotations.0"/>
       <ownedStyle xmi:type="diagram:Note" uid="_87qwQl9AEfG2woV45ZWesg" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
-        <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
-      </ownedStyle>
-      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']"/>
-    </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNode" uid="_87qwRF9AEfG2woV45ZWesg" name="required" width="8" height="8" resizeKind="NSEW">
-      <target xmi:type="core:Annotation" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@annotations.0"/>
-      <semanticElements xmi:type="core:Annotation" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@annotations.0"/>
-      <ownedStyle xmi:type="diagram:Note" uid="_87qwRV9AEfG2woV45ZWesg" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
         <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']"/>
@@ -3622,17 +3603,17 @@
             <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@style"/>
           </ownedStyle>
           <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']"/>
-          <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_89gjUF9AEfG2woV45ZWesg" name="«AddedSimpleField»  Timestamp: Invalid Type" tooltipText="AddedSimpleField Timestamp" width="20" height="3">
+          <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_nkthQGAmEfGoR9OYUPLRbA" name="«AddedSimpleField»  Timestamp: Invalid Type" tooltipText="AddedSimpleField Timestamp" width="20" height="3">
             <target xmi:type="dop-extension:AddedSimpleField" href="timestampcheckin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.0"/>
             <semanticElements xmi:type="dop-extension:AddedSimpleField" href="timestampcheckin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.0"/>
-            <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_t2KEgV9SEfGS5otshD36jw" labelSize="9" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+            <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_nkthQWAmEfGoR9OYUPLRbA" labelSize="9" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
               <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@conditionnalStyles.1/@style"/>
             </ownedStyle>
             <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']"/>
-            <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_89iYgF9AEfG2woV45ZWesg" name="«AddedSlot»  timestamp: Invalid Type" tooltipText="AddedSlot timestamp" width="20" height="3">
+            <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_ol0Y8GAmEfGoR9OYUPLRbA" name="«AddedSlot»  timestamp: Invalid Type" tooltipText="AddedSlot timestamp" width="20" height="3">
               <target xmi:type="dop-extension:AddedSlot" href="timestampcheckin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.0/@subViewComponentParts.0"/>
               <semanticElements xmi:type="dop-extension:AddedSlot" href="timestampcheckin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.0/@subViewComponentParts.0"/>
-              <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_t2KEhF9SEfGS5otshD36jw" labelSize="9" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+              <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_ol1AAGAmEfGoR9OYUPLRbA" labelSize="9" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
                 <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@conditionnalStyles.1/@style"/>
               </ownedStyle>
               <actualMapping xmi:type="description_1:ContainerMappingImport" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@subContainerMappings[name='SubViewComponentPart']"/>
@@ -5674,8 +5655,6 @@
       <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']"/>
     </ownedDiagramElements>
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_-gZScF9AEfG2woV45ZWesg" name="required" width="8" height="8" resizeKind="NSEW">
-      <target xmi:type="core:Annotation" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@annotations.0"/>
-      <semanticElements xmi:type="core:Annotation" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@annotations.0"/>
       <ownedStyle xmi:type="diagram:Note" uid="_-gZScV9AEfG2woV45ZWesg" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
         <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
       </ownedStyle>
@@ -7127,17 +7106,6 @@
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_Cfasx19BEfG2woV45ZWesg" fontName=".AppleSystemUIFont"/>
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_CfasyF9BEfG2woV45ZWesg" x="700" width="80" height="80"/>
-        </children>
-        <children xmi:type="notation:Node" xmi:id="_Cfasy19BEfG2woV45ZWesg" type="2001" element="_CeVusV9BEfG2woV45ZWesg">
-          <children xmi:type="notation:Node" xmi:id="_Cfaszl9BEfG2woV45ZWesg" type="5002">
-            <layoutConstraint xmi:type="notation:Location" xmi:id="_Cfasz19BEfG2woV45ZWesg" y="5"/>
-          </children>
-          <children xmi:type="notation:Node" xmi:id="_CfflWV9BEfG2woV45ZWesg" type="3013" element="_CeVusl9BEfG2woV45ZWesg">
-            <styles xmi:type="notation:ShapeStyle" xmi:id="_CfflWl9BEfG2woV45ZWesg" fontName=".AppleSystemUIFont"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_CfflW19BEfG2woV45ZWesg"/>
-          </children>
-          <styles xmi:type="notation:ShapeStyle" xmi:id="_CfaszF9BEfG2woV45ZWesg" fontName=".AppleSystemUIFont"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_CfaszV9BEfG2woV45ZWesg" x="840" width="80" height="80"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_Cfas0F9BEfG2woV45ZWesg" type="2001" element="_CeVutF9BEfG2woV45ZWesg">
           <children xmi:type="notation:Node" xmi:id="_Cfas019BEfG2woV45ZWesg" type="5002">
@@ -8711,24 +8679,6 @@
                       <styles xmi:type="notation:ShapeStyle" xmi:id="_Cfj2yV9BEfG2woV45ZWesg" fontName=".AppleSystemUIFont" fontHeight="8"/>
                       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Cfj2yl9BEfG2woV45ZWesg" x="291" y="29"/>
                     </children>
-                    <children xmi:type="notation:Node" xmi:id="_Cfj2z19BEfG2woV45ZWesg" type="3008" element="_Ce3TFl9BEfG2woV45ZWesg">
-                      <children xmi:type="notation:Node" xmi:id="_Cfj20l9BEfG2woV45ZWesg" type="5005"/>
-                      <children xmi:type="notation:Node" xmi:id="_Cfj2019BEfG2woV45ZWesg" type="7002">
-                        <children xmi:type="notation:Node" xmi:id="_Cfj25F9BEfG2woV45ZWesg" type="3008" element="_Ce6WY19BEfG2woV45ZWesg">
-                          <children xmi:type="notation:Node" xmi:id="_Cfj2519BEfG2woV45ZWesg" type="5005"/>
-                          <children xmi:type="notation:Node" xmi:id="_Cfj26F9BEfG2woV45ZWesg" type="7002">
-                            <styles xmi:type="notation:SortingStyle" xmi:id="_Cfj26V9BEfG2woV45ZWesg"/>
-                            <styles xmi:type="notation:FilteringStyle" xmi:id="_Cfj26l9BEfG2woV45ZWesg"/>
-                          </children>
-                          <styles xmi:type="notation:ShapeStyle" xmi:id="_Cfj25V9BEfG2woV45ZWesg" fontName=".AppleSystemUIFont" fontHeight="8"/>
-                          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Cfj25l9BEfG2woV45ZWesg" x="31" y="30"/>
-                        </children>
-                        <styles xmi:type="notation:SortingStyle" xmi:id="_Cfj21F9BEfG2woV45ZWesg"/>
-                        <styles xmi:type="notation:FilteringStyle" xmi:id="_Cfj21V9BEfG2woV45ZWesg"/>
-                      </children>
-                      <styles xmi:type="notation:ShapeStyle" xmi:id="_Cfj20F9BEfG2woV45ZWesg" fontName=".AppleSystemUIFont" fontHeight="8"/>
-                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Cfj20V9BEfG2woV45ZWesg" x="563" y="20"/>
-                    </children>
                     <children xmi:type="notation:Node" xmi:id="_sk_7cF9OEfGS5otshD36jw" type="3008" element="_shZN0F9OEfGS5otshD36jw">
                       <children xmi:type="notation:Node" xmi:id="_slAigF9OEfGS5otshD36jw" type="5005"/>
                       <children xmi:type="notation:Node" xmi:id="_slAigV9OEfGS5otshD36jw" type="7002">
@@ -9256,22 +9206,6 @@
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_CfnhQl9BEfG2woV45ZWesg" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_CfnhQ19BEfG2woV45ZWesg" id="(0.5,0.5)"/>
         </edges>
-        <edges xmi:type="notation:Edge" xmi:id="_CfnhRF9BEfG2woV45ZWesg" type="4001" element="_CfXCUl9BEfG2woV45ZWesg" source="_Cfj2z19BEfG2woV45ZWesg" target="_Cfasy19BEfG2woV45ZWesg">
-          <children xmi:type="notation:Node" xmi:id="_CfnhSF9BEfG2woV45ZWesg" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_CfnhSV9BEfG2woV45ZWesg" y="-9"/>
-          </children>
-          <children xmi:type="notation:Node" xmi:id="_CfnhSl9BEfG2woV45ZWesg" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_CfnhS19BEfG2woV45ZWesg" y="10"/>
-          </children>
-          <children xmi:type="notation:Node" xmi:id="_CfnhTF9BEfG2woV45ZWesg" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_CfnhTV9BEfG2woV45ZWesg" x="1" y="11"/>
-          </children>
-          <styles xmi:type="notation:ConnectorStyle" xmi:id="_CfnhRV9BEfG2woV45ZWesg"/>
-          <styles xmi:type="notation:FontStyle" xmi:id="_CfnhRl9BEfG2woV45ZWesg" fontName=".AppleSystemUIFont" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_CfnhR19BEfG2woV45ZWesg" points="[-121, -1, 22808, 131]$[-22889, -132, 40, 0]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_CfnhTl9BEfG2woV45ZWesg" id="(0.5,0.5)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_CfnhT19BEfG2woV45ZWesg" id="(0.5,0.5)"/>
-        </edges>
         <edges xmi:type="notation:Edge" xmi:id="_CfnhXF9BEfG2woV45ZWesg" type="4001" element="_CfXCXF9BEfG2woV45ZWesg" source="_Cfkdw19BEfG2woV45ZWesg" target="_Cfas319BEfG2woV45ZWesg">
           <children xmi:type="notation:Node" xmi:id="_CfnhYF9BEfG2woV45ZWesg" type="6001">
             <layoutConstraint xmi:type="notation:Bounds" xmi:id="_CfnhYV9BEfG2woV45ZWesg" y="-10"/>
@@ -9377,14 +9311,6 @@
       <target xmi:type="core:Annotation" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.0/@annotations.0"/>
       <semanticElements xmi:type="core:Annotation" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.0/@annotations.0"/>
       <ownedStyle xmi:type="diagram:Note" uid="_CeVur19BEfG2woV45ZWesg" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
-        <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
-      </ownedStyle>
-      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']"/>
-    </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNode" uid="_CeVusV9BEfG2woV45ZWesg" name="required" incomingEdges="_CfXCUl9BEfG2woV45ZWesg" width="8" height="8" resizeKind="NSEW">
-      <target xmi:type="core:Annotation" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@annotations.0"/>
-      <semanticElements xmi:type="core:Annotation" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@annotations.0"/>
-      <ownedStyle xmi:type="diagram:Note" uid="_CeVusl9BEfG2woV45ZWesg" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
         <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']"/>
@@ -10810,50 +10736,31 @@
               <actualMapping xmi:type="description_1:ContainerMappingImport" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@subContainerMappings[name='SubViewComponentPart']"/>
             </ownedDiagramElements>
           </ownedDiagramElements>
-          <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_Ce3TFl9BEfG2woV45ZWesg" name="«SimpleField»  Attendeeid: Invalid Type" tooltipText="SimpleField Attendeeid" outgoingEdges="_CfXCUl9BEfG2woV45ZWesg" width="20" height="3">
-            <target xmi:type="ext:SimpleField" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1"/>
-            <semanticElements xmi:type="ext:SimpleField" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1"/>
-            <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
-            <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
-            <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
-            <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_ClB5l19OEfGS5otshD36jw" labelSize="9" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
-              <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@conditionnalStyles.1/@style"/>
-            </ownedStyle>
-            <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']"/>
-            <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_Ce6WY19BEfG2woV45ZWesg" name="«IFMLSlot»  attendeeId: Invalid Type" tooltipText="IFMLSlot attendeeId" width="20" height="3">
-              <target xmi:type="ext:IFMLSlot" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@subViewComponentParts.0"/>
-              <semanticElements xmi:type="ext:IFMLSlot" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@subViewComponentParts.0"/>
-              <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_ClB5oF9OEfGS5otshD36jw" labelSize="9" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
-                <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@conditionnalStyles.1/@style"/>
-              </ownedStyle>
-              <actualMapping xmi:type="description_1:ContainerMappingImport" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@subContainerMappings[name='SubViewComponentPart']"/>
-            </ownedDiagramElements>
-          </ownedDiagramElements>
           <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_shZN0F9OEfGS5otshD36jw" name="«DataBinding»  Attendee List Data" tooltipText="DataBinding Attendee List Data" width="20" height="3">
-            <target xmi:type="core:DataBinding" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.2"/>
-            <semanticElements xmi:type="core:DataBinding" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.2"/>
+            <target xmi:type="core:DataBinding" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1"/>
+            <semanticElements xmi:type="core:DataBinding" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1"/>
             <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_shZ04F9OEfGS5otshD36jw" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
               <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@style"/>
             </ownedStyle>
             <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']"/>
             <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_2yg4UF9OEfGS5otshD36jw" name="«SelectionField»  Attendee Id: Invalid Type" tooltipText="SelectionField Attendee Id" width="20" height="3">
-              <target xmi:type="ext:SelectionField" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.2/@subViewComponentParts.0"/>
-              <semanticElements xmi:type="ext:SelectionField" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.2/@subViewComponentParts.0"/>
+              <target xmi:type="ext:SelectionField" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@subViewComponentParts.0"/>
+              <semanticElements xmi:type="ext:SelectionField" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@subViewComponentParts.0"/>
               <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_2yg4UV9OEfGS5otshD36jw" labelSize="9" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
                 <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@conditionnalStyles.1/@style"/>
               </ownedStyle>
               <actualMapping xmi:type="description_1:ContainerMappingImport" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@subContainerMappings[name='SubViewComponentPart']"/>
               <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_RiC2AF9PEfGS5otshD36jw" name="«IFMLSlot»  attendeeId: Invalid Type" tooltipText="IFMLSlot attendeeId" width="20" height="3">
-                <target xmi:type="ext:IFMLSlot" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.2/@subViewComponentParts.0/@subViewComponentParts.0"/>
-                <semanticElements xmi:type="ext:IFMLSlot" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.2/@subViewComponentParts.0/@subViewComponentParts.0"/>
+                <target xmi:type="ext:IFMLSlot" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@subViewComponentParts.0/@subViewComponentParts.0"/>
+                <semanticElements xmi:type="ext:IFMLSlot" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@subViewComponentParts.0/@subViewComponentParts.0"/>
                 <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_RiDdEF9PEfGS5otshD36jw" labelSize="9" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
                   <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@conditionnalStyles.1/@style"/>
                 </ownedStyle>
                 <actualMapping xmi:type="description_1:ContainerMappingImport" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@subContainerMappings[name='SubViewComponentPart']"/>
               </ownedDiagramElements>
               <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_SUnicF9PEfGS5otshD36jw" name="«IFMLSlot»  email: Invalid Type" tooltipText="IFMLSlot email" width="20" height="3">
-                <target xmi:type="ext:IFMLSlot" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.2/@subViewComponentParts.0/@subViewComponentParts.1"/>
-                <semanticElements xmi:type="ext:IFMLSlot" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.2/@subViewComponentParts.0/@subViewComponentParts.1"/>
+                <target xmi:type="ext:IFMLSlot" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@subViewComponentParts.0/@subViewComponentParts.1"/>
+                <semanticElements xmi:type="ext:IFMLSlot" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@subViewComponentParts.0/@subViewComponentParts.1"/>
                 <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_SUoJgF9PEfGS5otshD36jw" labelSize="9" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
                   <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@conditionnalStyles.1/@style"/>
                 </ownedStyle>
@@ -11144,14 +11051,6 @@
       <ownedStyle xmi:type="diagram:EdgeStyle" uid="_Clqy1F9OEfGS5otshD36jw" targetArrow="NoDecoration" strokeColor="69,69,69">
         <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='FromObjectToAnnotation']/@conditionnalStyles.0/@style"/>
         <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_Clqy1V9OEfGS5otshD36jw"/>
-      </ownedStyle>
-      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='FromObjectToAnnotation']"/>
-    </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_CfXCUl9BEfG2woV45ZWesg" sourceNode="_Ce3TFl9BEfG2woV45ZWesg" targetNode="_CeVusV9BEfG2woV45ZWesg">
-      <target xmi:type="ext:SimpleField" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1"/>
-      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_Clqy2F9OEfGS5otshD36jw" targetArrow="NoDecoration" strokeColor="69,69,69">
-        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='FromObjectToAnnotation']/@conditionnalStyles.0/@style"/>
-        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_Clqy2V9OEfGS5otshD36jw"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@edgeMappings[name='FromObjectToAnnotation']"/>
     </ownedDiagramElements>
@@ -13643,8 +13542,6 @@
       <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']"/>
     </ownedDiagramElements>
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_ENzhMF9BEfG2woV45ZWesg" name="required" width="8" height="8" resizeKind="NSEW">
-      <target xmi:type="core:Annotation" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@annotations.0"/>
-      <semanticElements xmi:type="core:Annotation" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@annotations.0"/>
       <ownedStyle xmi:type="diagram:Note" uid="_ENzhMV9BEfG2woV45ZWesg" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
         <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
       </ownedStyle>
@@ -15613,17 +15510,6 @@
           <styles xmi:type="notation:ShapeStyle" xmi:id="_F8sr919BEfG2woV45ZWesg" fontName=".AppleSystemUIFont"/>
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8sr-F9BEfG2woV45ZWesg" x="700" width="80" height="80"/>
         </children>
-        <children xmi:type="notation:Node" xmi:id="_F8sr-19BEfG2woV45ZWesg" type="2001" element="_F8G2El9BEfG2woV45ZWesg">
-          <children xmi:type="notation:Node" xmi:id="_F8sr_l9BEfG2woV45ZWesg" type="5002">
-            <layoutConstraint xmi:type="notation:Location" xmi:id="_F8sr_19BEfG2woV45ZWesg" y="5"/>
-          </children>
-          <children xmi:type="notation:Node" xmi:id="_F8wWcV9BEfG2woV45ZWesg" type="3013" element="_F8G2E19BEfG2woV45ZWesg">
-            <styles xmi:type="notation:ShapeStyle" xmi:id="_F8wWcl9BEfG2woV45ZWesg" fontName=".AppleSystemUIFont"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8wWc19BEfG2woV45ZWesg"/>
-          </children>
-          <styles xmi:type="notation:ShapeStyle" xmi:id="_F8sr_F9BEfG2woV45ZWesg" fontName=".AppleSystemUIFont"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8sr_V9BEfG2woV45ZWesg" x="840" width="80" height="80"/>
-        </children>
         <children xmi:type="notation:Node" xmi:id="_F8ssAF9BEfG2woV45ZWesg" type="2001" element="_F8G2FV9BEfG2woV45ZWesg">
           <children xmi:type="notation:Node" xmi:id="_F8ssA19BEfG2woV45ZWesg" type="5002">
             <layoutConstraint xmi:type="notation:Location" xmi:id="_F8ssBF9BEfG2woV45ZWesg" y="5"/>
@@ -16260,7 +16146,7 @@
             <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8w9019BEfG2woV45ZWesg"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_F8uhRV9BEfG2woV45ZWesg" fontName=".AppleSystemUIFont"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8uhRl9BEfG2woV45ZWesg" x="10920" width="80" height="80"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8uhRl9BEfG2woV45ZWesg" x="11040" y="280" width="80" height="80"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_F8uhSV9BEfG2woV45ZWesg" type="2001" element="_F8IrWV9BEfG2woV45ZWesg">
           <children xmi:type="notation:Node" xmi:id="_F8uhTF9BEfG2woV45ZWesg" type="5002">
@@ -16337,7 +16223,7 @@
             <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8xkcV9BEfG2woV45ZWesg"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_F8uhaF9BEfG2woV45ZWesg" fontName=".AppleSystemUIFont"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8uhaV9BEfG2woV45ZWesg" x="11900" width="80" height="80"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8uhaV9BEfG2woV45ZWesg" x="12101" y="144" width="80" height="80"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_F8uhbF9BEfG2woV45ZWesg" type="2001" element="_F8Irbl9BEfG2woV45ZWesg">
           <children xmi:type="notation:Node" xmi:id="_F8uhb19BEfG2woV45ZWesg" type="5002">
@@ -16348,7 +16234,7 @@
             <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8xkdF9BEfG2woV45ZWesg"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_F8uhbV9BEfG2woV45ZWesg" fontName=".AppleSystemUIFont"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8uhbl9BEfG2woV45ZWesg" x="12040" width="80" height="80"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8uhbl9BEfG2woV45ZWesg" x="12296" y="120" width="80" height="80"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_F8uhcV9BEfG2woV45ZWesg" type="2001" element="_F8IrcV9BEfG2woV45ZWesg">
           <children xmi:type="notation:Node" xmi:id="_F8uhdF9BEfG2woV45ZWesg" type="5002">
@@ -16370,7 +16256,7 @@
             <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8xkel9BEfG2woV45ZWesg"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_F8uhd19BEfG2woV45ZWesg" fontName=".AppleSystemUIFont"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8uheF9BEfG2woV45ZWesg" x="12320" width="80" height="80"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8uheF9BEfG2woV45ZWesg" x="12496" y="252" width="80" height="80"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_F8uhe19BEfG2woV45ZWesg" type="2001" element="_F8JSQF9BEfG2woV45ZWesg">
           <children xmi:type="notation:Node" xmi:id="_F8uhfl9BEfG2woV45ZWesg" type="5002">
@@ -16414,7 +16300,7 @@
             <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8xkhl9BEfG2woV45ZWesg"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_F8uhi19BEfG2woV45ZWesg" fontName=".AppleSystemUIFont"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8uhjF9BEfG2woV45ZWesg" x="12880" width="80" height="80"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8uhjF9BEfG2woV45ZWesg" x="21120" y="544" width="80" height="80"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_F8vIIl9BEfG2woV45ZWesg" type="2001" element="_F8JSTF9BEfG2woV45ZWesg">
           <children xmi:type="notation:Node" xmi:id="_F8vIJV9BEfG2woV45ZWesg" type="5002">
@@ -16978,7 +16864,7 @@
                             <styles xmi:type="notation:FilteringStyle" xmi:id="_F8yynl9BEfG2woV45ZWesg"/>
                           </children>
                           <styles xmi:type="notation:ShapeStyle" xmi:id="_F8yymV9BEfG2woV45ZWesg" fontName=".AppleSystemUIFont" fontHeight="8"/>
-                          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8yyml9BEfG2woV45ZWesg" x="31" y="30"/>
+                          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8yyml9BEfG2woV45ZWesg" x="-5" y="13"/>
                         </children>
                         <children xmi:type="notation:Node" xmi:id="_F8yyn19BEfG2woV45ZWesg" type="3008" element="_F8XUs19BEfG2woV45ZWesg">
                           <children xmi:type="notation:Node" xmi:id="_F8yyol9BEfG2woV45ZWesg" type="5005"/>
@@ -16993,7 +16879,7 @@
                         <styles xmi:type="notation:FilteringStyle" xmi:id="_F8yyl19BEfG2woV45ZWesg"/>
                       </children>
                       <styles xmi:type="notation:ShapeStyle" xmi:id="_F8yykl9BEfG2woV45ZWesg" fontName=".AppleSystemUIFont" fontHeight="8"/>
-                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8yyk19BEfG2woV45ZWesg" x="31" y="29"/>
+                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8yyk19BEfG2woV45ZWesg" x="27" y="8"/>
                     </children>
                     <styles xmi:type="notation:SortingStyle" xmi:id="_F8yyhV9BEfG2woV45ZWesg"/>
                     <styles xmi:type="notation:FilteringStyle" xmi:id="_F8yyhl9BEfG2woV45ZWesg"/>
@@ -17142,23 +17028,23 @@
                 <children xmi:type="notation:Node" xmi:id="_F8zZvF9BEfG2woV45ZWesg" type="3008" element="_F8Zw819BEfG2woV45ZWesg">
                   <children xmi:type="notation:Node" xmi:id="_F8zZv19BEfG2woV45ZWesg" type="5005"/>
                   <children xmi:type="notation:Node" xmi:id="_F8zZwF9BEfG2woV45ZWesg" type="7002">
-                    <children xmi:type="notation:Node" xmi:id="_F8zZyF9BEfG2woV45ZWesg" type="3008" element="_F8a_EF9BEfG2woV45ZWesg">
-                      <children xmi:type="notation:Node" xmi:id="_F8zZy19BEfG2woV45ZWesg" type="5005"/>
-                      <children xmi:type="notation:Node" xmi:id="_F8zZzF9BEfG2woV45ZWesg" type="7002">
-                        <children xmi:type="notation:Node" xmi:id="_F8zZz19BEfG2woV45ZWesg" type="3008" element="_F8a_E19BEfG2woV45ZWesg">
-                          <children xmi:type="notation:Node" xmi:id="_F8zZ0l9BEfG2woV45ZWesg" type="5005"/>
-                          <children xmi:type="notation:Node" xmi:id="_F8zZ019BEfG2woV45ZWesg" type="7002">
-                            <styles xmi:type="notation:SortingStyle" xmi:id="_F8zZ1F9BEfG2woV45ZWesg"/>
-                            <styles xmi:type="notation:FilteringStyle" xmi:id="_F8zZ1V9BEfG2woV45ZWesg"/>
+                    <children xmi:type="notation:Node" xmi:id="_5QeZYGAbEfGoR9OYUPLRbA" type="3008" element="_5MkJwGAbEfGoR9OYUPLRbA">
+                      <children xmi:type="notation:Node" xmi:id="_5QnjUGAbEfGoR9OYUPLRbA" type="5005"/>
+                      <children xmi:type="notation:Node" xmi:id="_5QnjUWAbEfGoR9OYUPLRbA" type="7002">
+                        <children xmi:type="notation:Node" xmi:id="_DU650GAcEfGoR9OYUPLRbA" type="3008" element="_DRQh0GAcEfGoR9OYUPLRbA">
+                          <children xmi:type="notation:Node" xmi:id="_DU6502AcEfGoR9OYUPLRbA" type="5005"/>
+                          <children xmi:type="notation:Node" xmi:id="_DU651GAcEfGoR9OYUPLRbA" type="7002">
+                            <styles xmi:type="notation:SortingStyle" xmi:id="_DU651WAcEfGoR9OYUPLRbA"/>
+                            <styles xmi:type="notation:FilteringStyle" xmi:id="_DU651mAcEfGoR9OYUPLRbA"/>
                           </children>
-                          <styles xmi:type="notation:ShapeStyle" xmi:id="_F8zZ0F9BEfG2woV45ZWesg" fontName=".AppleSystemUIFont" fontHeight="8"/>
-                          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8zZ0V9BEfG2woV45ZWesg" x="31" y="30"/>
+                          <styles xmi:type="notation:ShapeStyle" xmi:id="_DU650WAcEfGoR9OYUPLRbA" fontName=".AppleSystemUIFont"/>
+                          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_DU650mAcEfGoR9OYUPLRbA" x="23" y="22" width="113" height="29"/>
                         </children>
-                        <styles xmi:type="notation:SortingStyle" xmi:id="_F8zZzV9BEfG2woV45ZWesg"/>
-                        <styles xmi:type="notation:FilteringStyle" xmi:id="_F8zZzl9BEfG2woV45ZWesg"/>
+                        <styles xmi:type="notation:SortingStyle" xmi:id="_5QnjUmAbEfGoR9OYUPLRbA"/>
+                        <styles xmi:type="notation:FilteringStyle" xmi:id="_5QnjU2AbEfGoR9OYUPLRbA"/>
                       </children>
-                      <styles xmi:type="notation:ShapeStyle" xmi:id="_F8zZyV9BEfG2woV45ZWesg" fontName=".AppleSystemUIFont" fontHeight="8"/>
-                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8zZyl9BEfG2woV45ZWesg" x="31" y="29"/>
+                      <styles xmi:type="notation:ShapeStyle" xmi:id="_5QeZYWAbEfGoR9OYUPLRbA" fontName=".AppleSystemUIFont" fontHeight="8"/>
+                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_5QeZYmAbEfGoR9OYUPLRbA" x="27" y="12" width="165" height="69"/>
                     </children>
                     <styles xmi:type="notation:SortingStyle" xmi:id="_F8zZwV9BEfG2woV45ZWesg"/>
                     <styles xmi:type="notation:FilteringStyle" xmi:id="_F8zZwl9BEfG2woV45ZWesg"/>
@@ -17573,17 +17459,17 @@
         </edges>
         <edges xmi:type="notation:Edge" xmi:id="_F8113l9BEfG2woV45ZWesg" type="4001" element="_F8pokF9BEfG2woV45ZWesg" source="_F8yLl19BEfG2woV45ZWesg" target="_F8uhbF9BEfG2woV45ZWesg">
           <children xmi:type="notation:Node" xmi:id="_F8114l9BEfG2woV45ZWesg" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F811419BEfG2woV45ZWesg" y="-10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F811419BEfG2woV45ZWesg" x="1" y="-10"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_F8115F9BEfG2woV45ZWesg" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8115V9BEfG2woV45ZWesg" y="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8115V9BEfG2woV45ZWesg" y="11"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_F8115l9BEfG2woV45ZWesg" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F811519BEfG2woV45ZWesg" y="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F811519BEfG2woV45ZWesg" x="1" y="10"/>
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_F811319BEfG2woV45ZWesg"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_F8114F9BEfG2woV45ZWesg" fontName=".AppleSystemUIFont" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_F8114V9BEfG2woV45ZWesg" points="[0, 0, 110, 60]$[-110, -60, 0, 0]"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_F8114V9BEfG2woV45ZWesg" points="[-314, -7, 10092, 196]$[-10366, -203, 40, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_F8116F9BEfG2woV45ZWesg" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_F8116V9BEfG2woV45ZWesg" id="(0.5,0.5)"/>
         </edges>
@@ -17637,17 +17523,17 @@
         </edges>
         <edges xmi:type="notation:Edge" xmi:id="_F82c5l9BEfG2woV45ZWesg" type="4001" element="_F8qPqV9BEfG2woV45ZWesg" source="_F8yLs19BEfG2woV45ZWesg" target="_F8uhdl9BEfG2woV45ZWesg">
           <children xmi:type="notation:Node" xmi:id="_F82c6l9BEfG2woV45ZWesg" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F82c619BEfG2woV45ZWesg" y="-10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F82c619BEfG2woV45ZWesg" x="2" y="-9"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_F82c7F9BEfG2woV45ZWesg" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F82c7V9BEfG2woV45ZWesg" y="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F82c7V9BEfG2woV45ZWesg" x="1" y="11"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_F82c7l9BEfG2woV45ZWesg" type="6003">
             <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F82c719BEfG2woV45ZWesg" y="10"/>
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_F82c519BEfG2woV45ZWesg"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_F82c6F9BEfG2woV45ZWesg" fontName=".AppleSystemUIFont" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_F82c6V9BEfG2woV45ZWesg" points="[1, 1, -40, -40]$[1, 1, -40, -40]"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_F82c6V9BEfG2woV45ZWesg" points="[-87, -3, 10568, 276]$[-10615, -278, 40, 1]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_F82c8F9BEfG2woV45ZWesg" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_F82c8V9BEfG2woV45ZWesg" id="(0.5,0.5)"/>
         </edges>
@@ -17669,17 +17555,17 @@
         </edges>
         <edges xmi:type="notation:Edge" xmi:id="_F82c_l9BEfG2woV45ZWesg" type="4001" element="_F8qPs19BEfG2woV45ZWesg" source="_F8yLwV9BEfG2woV45ZWesg" target="_F8uhil9BEfG2woV45ZWesg">
           <children xmi:type="notation:Node" xmi:id="_F82dAl9BEfG2woV45ZWesg" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F82dA19BEfG2woV45ZWesg" y="-10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F82dA19BEfG2woV45ZWesg" x="1" y="-9"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_F82dBF9BEfG2woV45ZWesg" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F82dBV9BEfG2woV45ZWesg" y="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F82dBV9BEfG2woV45ZWesg" x="1" y="12"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_F82dBl9BEfG2woV45ZWesg" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F82dB19BEfG2woV45ZWesg" y="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F82dB19BEfG2woV45ZWesg" x="2" y="13"/>
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_F82c_19BEfG2woV45ZWesg"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_F82dAF9BEfG2woV45ZWesg" fontName=".AppleSystemUIFont" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_F82dAV9BEfG2woV45ZWesg" points="[1, 1, -40, -40]$[1, 1, -40, -40]"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_F82dAV9BEfG2woV45ZWesg" points="[-89, 1, 868, -12]$[-917, 12, 40, -1]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_F82dCF9BEfG2woV45ZWesg" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_F82dCV9BEfG2woV45ZWesg" id="(0.5,0.5)"/>
         </edges>
@@ -17731,14 +17617,6 @@
       <target xmi:type="core:Annotation" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.0/@annotations.0"/>
       <semanticElements xmi:type="core:Annotation" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.0/@annotations.0"/>
       <ownedStyle xmi:type="diagram:Note" uid="_F8G2EF9BEfG2woV45ZWesg" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
-        <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
-      </ownedStyle>
-      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']"/>
-    </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNode" uid="_F8G2El9BEfG2woV45ZWesg" name="required" width="8" height="8" resizeKind="NSEW">
-      <target xmi:type="core:Annotation" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@annotations.0"/>
-      <semanticElements xmi:type="core:Annotation" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@annotations.0"/>
-      <ownedStyle xmi:type="diagram:Note" uid="_F8G2E19BEfG2woV45ZWesg" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
         <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']"/>
@@ -18202,6 +18080,9 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_F8IrVl9BEfG2woV45ZWesg" name="PUT" width="8" height="8" resizeKind="NSEW">
       <target xmi:type="core:Annotation" href="review.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@annotations.0"/>
       <semanticElements xmi:type="core:Annotation" href="review.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@annotations.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
       <ownedStyle xmi:type="diagram:Note" uid="_F8IrV19BEfG2woV45ZWesg" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
         <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
       </ownedStyle>
@@ -18258,6 +18139,9 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_F8Ira19BEfG2woV45ZWesg" name="PUT" width="8" height="8" resizeKind="NSEW">
       <target xmi:type="core:Annotation" href="timestampcheckin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@annotations.0"/>
       <semanticElements xmi:type="core:Annotation" href="timestampcheckin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@annotations.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
       <ownedStyle xmi:type="diagram:Note" uid="_F8IrbF9BEfG2woV45ZWesg" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
         <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
       </ownedStyle>
@@ -18266,6 +18150,9 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_F8Irbl9BEfG2woV45ZWesg" name="/priorityreport" incomingEdges="_F8pokF9BEfG2woV45ZWesg" width="8" height="8" resizeKind="NSEW">
       <target xmi:type="core:Annotation" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@annotations.0"/>
       <semanticElements xmi:type="core:Annotation" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@annotations.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
       <ownedStyle xmi:type="diagram:Note" uid="_F8Irb19BEfG2woV45ZWesg" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
         <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
       </ownedStyle>
@@ -18282,6 +18169,9 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_F8IrdF9BEfG2woV45ZWesg" name="DELETE" incomingEdges="_F8qPqV9BEfG2woV45ZWesg" width="8" height="8" resizeKind="NSEW">
       <target xmi:type="core:Annotation" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@annotations.0"/>
       <semanticElements xmi:type="core:Annotation" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@annotations.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
       <ownedStyle xmi:type="diagram:Note" uid="_F8IrdV9BEfG2woV45ZWesg" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
         <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
       </ownedStyle>
@@ -18314,6 +18204,9 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_F8JSSV9BEfG2woV45ZWesg" name="PUT" incomingEdges="_F8qPs19BEfG2woV45ZWesg" width="8" height="8" resizeKind="NSEW">
       <target xmi:type="core:Annotation" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@annotations.0"/>
       <semanticElements xmi:type="core:Annotation" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@annotations.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
       <ownedStyle xmi:type="diagram:Note" uid="_F8JSSl9BEfG2woV45ZWesg" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
         <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
       </ownedStyle>
@@ -18989,13 +18882,19 @@
           <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_F8WtoF9BEfG2woV45ZWesg" name="«ModifiedDataBinding»  priorityreport" tooltipText="ModifiedDataBinding priorityreport" width="20" height="3">
             <target xmi:type="dop-extension:ModifiedDataBinding" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0"/>
             <semanticElements xmi:type="dop-extension:ModifiedDataBinding" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0"/>
+            <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+            <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+            <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
             <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_F8WtoV9BEfG2woV45ZWesg" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
               <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@style"/>
             </ownedStyle>
             <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']"/>
-            <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_F8XUsF9BEfG2woV45ZWesg" name="«AddedVisualizationAttribute»  Priorityreport: PriorityReport" tooltipText="AddedVisualizationAttribute Priorityreport" width="20" height="4">
+            <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_F8XUsF9BEfG2woV45ZWesg" name="«AddedVisualizationAttribute»  PriorityReport: PriorityReport" tooltipText="AddedVisualizationAttribute PriorityReport" width="20" height="4">
               <target xmi:type="dop-extension:AddedVisualizationAttribute" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@subViewComponentParts.0"/>
               <semanticElements xmi:type="dop-extension:AddedVisualizationAttribute" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@subViewComponentParts.0"/>
+              <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+              <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+              <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
               <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_nkG_A19PEfGS5otshD36jw" labelSize="9" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
                 <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@conditionnalStyles.0/@style"/>
               </ownedStyle>
@@ -19114,17 +19013,17 @@
             <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@style"/>
           </ownedStyle>
           <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']"/>
-          <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_F8a_EF9BEfG2woV45ZWesg" name="«AddedSimpleField»  Priorityreport: Invalid Type" tooltipText="AddedSimpleField Priorityreport" width="20" height="3">
-            <target xmi:type="dop-extension:AddedSimpleField" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.0"/>
-            <semanticElements xmi:type="dop-extension:AddedSimpleField" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.0"/>
-            <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_nkLQcV9PEfGS5otshD36jw" labelSize="9" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
-              <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@conditionnalStyles.1/@style"/>
+          <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_5MkJwGAbEfGoR9OYUPLRbA" name="«AddedDataBinding»  PriorityReport" tooltipText="AddedDataBinding PriorityReport" width="20" height="3">
+            <target xmi:type="dop-extension:AddedDataBinding" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.0"/>
+            <semanticElements xmi:type="dop-extension:AddedDataBinding" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.0"/>
+            <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_5MlX4GAbEfGoR9OYUPLRbA" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+              <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@style"/>
             </ownedStyle>
             <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']"/>
-            <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_F8a_E19BEfG2woV45ZWesg" name="«AddedSlot»  PriorityReport: Invalid Type" tooltipText="AddedSlot PriorityReport" width="20" height="3">
-              <target xmi:type="dop-extension:AddedSlot" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.0/@subViewComponentParts.0"/>
-              <semanticElements xmi:type="dop-extension:AddedSlot" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.0/@subViewComponentParts.0"/>
-              <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_nkLQdF9PEfGS5otshD36jw" labelSize="9" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+            <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_DRQh0GAcEfGoR9OYUPLRbA" name="«AddedSelectionField»  PriorityReport: Invalid Type" tooltipText="AddedSelectionField PriorityReport" width="20" height="3">
+              <target xmi:type="dop-extension:AddedSelectionField" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.0/@subViewComponentParts.0"/>
+              <semanticElements xmi:type="dop-extension:AddedSelectionField" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.0/@subViewComponentParts.0"/>
+              <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_DRQh0WAcEfGoR9OYUPLRbA" labelSize="9" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
                 <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@conditionnalStyles.1/@style"/>
               </ownedStyle>
               <actualMapping xmi:type="description_1:ContainerMappingImport" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@containerMappings[name='ViewContainer']/@subContainerMappings[name='ViewComponent']/@subContainerMappings[name='ViewComponentPart']/@subContainerMappings[name='SubViewComponentPart']"/>
@@ -21838,8 +21737,6 @@
       <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']"/>
     </ownedDiagramElements>
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_TARP4l9BEfG2woV45ZWesg" name="required" width="8" height="8" resizeKind="NSEW">
-      <target xmi:type="core:Annotation" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@annotations.0"/>
-      <semanticElements xmi:type="core:Annotation" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@annotations.0"/>
       <ownedStyle xmi:type="diagram:Note" uid="_TARP419BEfG2woV45ZWesg" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
         <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
       </ownedStyle>
@@ -26301,8 +26198,6 @@
       <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']"/>
     </ownedDiagramElements>
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_Urzksl9BEfG2woV45ZWesg" name="required" width="8" height="8" resizeKind="NSEW">
-      <target xmi:type="core:Annotation" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@annotations.0"/>
-      <semanticElements xmi:type="core:Annotation" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@annotations.0"/>
       <ownedStyle xmi:type="diagram:Note" uid="_Urzks19BEfG2woV45ZWesg" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
         <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
       </ownedStyle>
@@ -30707,8 +30602,6 @@
       <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']"/>
     </ownedDiagramElements>
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_W-gnIl9BEfG2woV45ZWesg" name="required" width="8" height="8" resizeKind="NSEW">
-      <target xmi:type="core:Annotation" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@annotations.0"/>
-      <semanticElements xmi:type="core:Annotation" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@annotations.0"/>
       <ownedStyle xmi:type="diagram:Note" uid="_W-gnI19BEfG2woV45ZWesg" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
         <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
       </ownedStyle>
@@ -34315,8 +34208,6 @@
       <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']"/>
     </ownedDiagramElements>
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_BzPUPV_mEfGH1_3fPz3k9w" name="required" width="8" height="8" resizeKind="NSEW">
-      <target xmi:type="core:Annotation" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@annotations.0"/>
-      <semanticElements xmi:type="core:Annotation" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.1/@annotations.0"/>
       <ownedStyle xmi:type="diagram:Note" uid="_BzP7QF_mEfGH1_3fPz3k9w" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
         <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
       </ownedStyle>

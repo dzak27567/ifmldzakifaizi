@@ -31,7 +31,7 @@
           </viewElementEvents>
           <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_3x-5pl9AEfG2woV45ZWesg" name="priorityreport" uniformResourceIdentifier="call/priorityreport/list">
             <parameters id="_3x-5p19AEfG2woV45ZWesg" name="id_report" direction="out"/>
-            <subViewComponentParts xsi:type="dop-extension:AddedVisualizationAttribute" id="_3x_gsF9AEfG2woV45ZWesg" name="Priorityreport" featureConcept="//@domainModel/@domainElements.1"/>
+            <subViewComponentParts xsi:type="dop-extension:AddedVisualizationAttribute" id="_3x_gsF9AEfG2woV45ZWesg" name="PriorityReport" featureConcept="//@domainModel/@domainElements.1"/>
             <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0"/>
           </viewComponentParts>
           <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0"/>
@@ -92,8 +92,8 @@
               <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
             </outInteractionFlows>
           </viewElementEvents>
-          <viewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_3yAHxF9AEfG2woV45ZWesg" name="Priorityreport">
-            <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="_3yAHxV9AEfG2woV45ZWesg" name="PriorityReport"/>
+          <viewComponentParts xsi:type="dop-extension:AddedDataBinding" id="_5MaYwGAbEfGoR9OYUPLRbA" name="PriorityReport" uniformResourceIdentifier="call/priorityreport/detail">
+            <subViewComponentParts xsi:type="dop-extension:AddedSelectionField" id="_DRMQYGAcEfGoR9OYUPLRbA" name="PriorityReport"/>
           </viewComponentParts>
           <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0"/>
         </viewElements>

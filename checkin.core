@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<core:IFMLModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://www.omg.org/spec/20130218/core" xmlns:ext="http://www.omg.org/spec/20130218/ext" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" id="_3bu80F9AEfG2woV45ZWesg" name="uml-dop">
+  <interactionFlowModel id="_3bu80V9AEfG2woV45ZWesg">
+    <interactionFlowModelElements xsi:type="core:ModuleDefinition" id="_3bu8019AEfG2woV45ZWesg" name="CheckIn">
+      <interactionFlowModelElement xsi:type="core:ViewContainer" id="VC_CheckIn" name="Table CheckIn Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0/@outInteractionFlows.0 //@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElementEvents.0/@outInteractionFlows.0 //@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@actionEvents.0/@outInteractionFlows.0 //@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@actionEvents.0/@outInteractionFlows.0">
+        <annotations text="/checkin"/>
+        <viewElementEvents id="_3bu88F9AEfG2woV45ZWesg" name="Add CheckIn">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_3bu88V9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3"/>
+        </viewElementEvents>
+        <viewElements xsi:type="ext:List" id="_3bu81V9AEfG2woV45ZWesg" name="Table CheckIn">
+          <viewElementEvents id="_3bu82V9AEfG2woV45ZWesg" name="Detail CheckIn">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_3bu82l9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1">
+              <parameterBindingGroup id="_3bu8219AEfG2woV45ZWesg">
+                <parameterBindings id="_3bu83F9AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewComponentParts.0/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewElementEvents id="_3bu83V9AEfG2woV45ZWesg" name="Delete CheckIn">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_3bu83l9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.1">
+              <parameterBindingGroup id="_3bu8319AEfG2woV45ZWesg">
+                <parameterBindings id="_3bu84F9AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.1/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewElementEvents id="_3bu8-V9AEfG2woV45ZWesg" name="Edit CheckIn">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_3bu8-l9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5">
+              <parameterBindingGroup id="_3bu8-19AEfG2woV45ZWesg">
+                <parameterBindings id="_3bu8_F9AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewComponentParts.0/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="core:DataBinding" id="_3bu81l9AEfG2woV45ZWesg" name="List CheckIn" uniformResourceIdentifier="call/checkin/list">
+            <parameters id="_3bu8119AEfG2woV45ZWesg" name="id_checkin" direction="out"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3bvj4F9AEfG2woV45ZWesg" name="Checkinid" featureConcept="//@domainModel/@domainElements.1"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3bwK8F9AEfG2woV45ZWesg" name="Attended" featureConcept="//@domainModel/@domainElements.2"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3bwK8l9AEfG2woV45ZWesg" name="Attendeeid" featureConcept="//@domainModel/@domainElements.3"/>
+          </viewComponentParts>
+        </viewElements>
+        <viewElements xsi:type="ext:IFMLWindow" id="_3bu84V9AEfG2woV45ZWesg" name="Konfirmasi Hapus CheckIn" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.1/@outInteractionFlows.0" isModal="true">
+          <parameters id="_3bu82F9AEfG2woV45ZWesg" name="id_checkin"/>
+          <viewElementEvents id="_3bu84l9AEfG2woV45ZWesg" name="Konfirmasi">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_3bu8419AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2">
+              <parameterBindingGroup id="_3bu85F9AEfG2woV45ZWesg">
+                <parameterBindings id="_3bu85V9AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.1/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+        </viewElements>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:ViewContainer" id="_3bu86l9AEfG2woV45ZWesg" name="Detail CheckIn Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="/checkin/:id_checkin"/>
+        <viewElementEvents id="_3bu8619AEfG2woV45ZWesg" name="Kembali">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_3bu87F9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </viewElementEvents>
+        <viewElements xsi:type="ext:Details" id="_3bu87V9AEfG2woV45ZWesg" name="Detail CheckIn">
+          <viewComponentParts xsi:type="core:DataBinding" id="_3bu8719AEfG2woV45ZWesg" name="Detail CheckIn" uniformResourceIdentifier="call/checkin/detail">
+            <parameters id="_3bu87l9AEfG2woV45ZWesg" name="id_checkin"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3bz1UF9AEfG2woV45ZWesg" name="Checkinid" featureConcept="//@domainModel/@domainElements.1"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3bz1UV9AEfG2woV45ZWesg" name="Attended" featureConcept="//@domainModel/@domainElements.2"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3bz1Ul9AEfG2woV45ZWesg" name="Attendeeid" featureConcept="//@domainModel/@domainElements.3"/>
+          </viewComponentParts>
+        </viewElements>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:IFMLAction" id="_3bu85l9AEfG2woV45ZWesg" name="Delete CheckIn" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.1/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="DELETE"/>
+        <parameters id="_3bu8519AEfG2woV45ZWesg" name="id_checkin"/>
+        <actionEvents id="_3bu86F9AEfG2woV45ZWesg" name="then">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_3bu86V9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </actionEvents>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:ViewContainer" id="_3bu88l9AEfG2woV45ZWesg" name="Add CheckIn Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="/checkin/add"/>
+        <viewElements xsi:type="ext:Form" id="_3bu8819AEfG2woV45ZWesg" name="Add CheckIn">
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_3bu89F9AEfG2woV45ZWesg" name="Submit">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_3bu89V9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4"/>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="ext:SimpleField" id="_3bz1VV9AEfG2woV45ZWesg" name="Attended">
+            <annotations text="required"/>
+            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_3bz1Vl9AEfG2woV45ZWesg" name="attended"/>
+          </viewComponentParts>
+          <viewComponentParts xsi:type="ext:SimpleField" id="_3bz1V19AEfG2woV45ZWesg" name="Attendeeid">
+            <annotations text="required"/>
+            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_3bz1WF9AEfG2woV45ZWesg" name="attendeeId"/>
+          </viewComponentParts>
+          <viewComponentParts xsi:type="core:DataBinding" id="_shOOsF9OEfGS5otshD36jw" name="Attendee List Data" uniformResourceIdentifier="call/attendeemanagement/list">
+            <subViewComponentParts xsi:type="ext:SelectionField" id="_2yY8gF9OEfGS5otshD36jw" name="Attendee Id">
+              <subViewComponentParts xsi:type="ext:IFMLSlot" id="_Rh_ysF9PEfGS5otshD36jw" name="attendeeId"/>
+              <subViewComponentParts xsi:type="ext:IFMLSlot" id="_SUm7YF9PEfGS5otshD36jw" name="email"/>
+            </subViewComponentParts>
+          </viewComponentParts>
+        </viewElements>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:IFMLAction" id="_3bu89l9AEfG2woV45ZWesg" name="Save CheckIn" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="POST"/>
+        <actionEvents id="_3bu8919AEfG2woV45ZWesg" name="then">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_3bu8-F9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </actionEvents>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:ViewContainer" id="_3bu8_V9AEfG2woV45ZWesg" name="Edit CheckIn Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.2/@outInteractionFlows.0">
+        <annotations text="/checkin/:id_checkin/edit"/>
+        <viewElements xsi:type="ext:Form" id="_3bu8_l9AEfG2woV45ZWesg" name="Edit CheckIn">
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_3bu9AV9AEfG2woV45ZWesg" name="Submit">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_3bu9Al9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6">
+              <parameterBindingGroup id="_3bu9A19AEfG2woV45ZWesg">
+                <parameterBindings id="_3bu9BF9AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="core:DataBinding" id="_3bu8_19AEfG2woV45ZWesg" name="CheckIn Data" uniformResourceIdentifier="call/checkin/detail">
+            <parameters id="_3bu9AF9AEfG2woV45ZWesg" name="id_checkin" direction="inout"/>
+            <subViewComponentParts xsi:type="ext:SimpleField" id="_3b0cYl9AEfG2woV45ZWesg" name="Attended">
+              <annotations text="required"/>
+              <subViewComponentParts xsi:type="ext:IFMLSlot" id="_3b0cY19AEfG2woV45ZWesg" name="attended"/>
+            </subViewComponentParts>
+          </viewComponentParts>
+        </viewElements>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:IFMLAction" id="_3bu9BV9AEfG2woV45ZWesg" name="Update CheckIn" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="PUT"/>
+        <parameters id="_3bu9Bl9AEfG2woV45ZWesg" name="id_checkin"/>
+        <actionEvents id="_3bu9B19AEfG2woV45ZWesg" name="then">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_3bu9CF9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </actionEvents>
+      </interactionFlowModelElement>
+    </interactionFlowModelElements>
+  </interactionFlowModel>
+  <domainModel id="_3bu80l9AEfG2woV45ZWesg">
+    <domainElements xsi:type="core:UMLDomainConcept" id="_3b0cZl9AEfG2woV45ZWesg" name="CheckInImpl">
+      <classifier xsi:type="uml:Class" href="uml-dop.uml#_Z6wdcEMAEfG1Y49jyyuFTQ"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3bvj4V9AEfG2woV45ZWesg" name="checkInId">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_kf_90EMAEfG1Y49jyyuFTQ"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3bwK8V9AEfG2woV45ZWesg" name="attended">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_ED5pcEMBEfG1Y49jyyuFTQ"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3bwK819AEfG2woV45ZWesg" name="attendeeId">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_iWQGsF1lEfG7s7BQH0kx9g"/>
+    </domainElements>
+  </domainModel>
+</core:IFMLModel>

@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<core:IFMLModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://www.omg.org/spec/20130218/core" xmlns:dop-extension="http://amanah.cs.ui.ac.id/ifml/dop" xmlns:ext="http://www.omg.org/spec/20130218/ext" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" id="_3x-5oF9AEfG2woV45ZWesg" name="uml-dop">
+  <interactionFlowModel id="_3x-5oV9AEfG2woV45ZWesg">
+    <interactionFlowModelElements xsi:type="dop-extension:DeltaModuleDefinition" id="_3x-5o19AEfG2woV45ZWesg" name="PriorityReport">
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_3x-5pF9AEfG2woV45ZWesg" name="Table PriorityReport Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElementEvents.0/@outInteractionFlows.0 //@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0/@outInteractionFlows.0 //@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@actionEvents.0/@outInteractionFlows.0 //@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@actionEvents.0/@outInteractionFlows.0">
+        <annotations text="/priorityreport"/>
+        <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_3x-5rF9AEfG2woV45ZWesg" name="Add Priority Report">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_3x-5rV9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3">
+            <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0"/>
+        </viewElementEvents>
+        <viewElements xsi:type="dop-extension:ModifiedList" id="_3x-5pV9AEfG2woV45ZWesg" name="Table PriorityReport">
+          <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_3x-5qF9AEfG2woV45ZWesg" name="Detail Priority Report">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_3x-5qV9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1">
+              <parameterBindingGroup id="_3x-5ql9AEfG2woV45ZWesg">
+                <parameterBindings id="_3x-5q19AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@parameters.0"/>
+              </parameterBindingGroup>
+              <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+            <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0"/>
+          </viewElementEvents>
+          <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_3x-5r19AEfG2woV45ZWesg" name="Edit Priority Report">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_3x-5sF9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5">
+              <parameterBindingGroup id="_3x-5sV9AEfG2woV45ZWesg">
+                <parameterBindings id="_3x-5sl9AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0"/>
+              </parameterBindingGroup>
+              <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.2/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+            <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.2"/>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_3x-5pl9AEfG2woV45ZWesg" name="priorityreport" uniformResourceIdentifier="call/priorityreport/list">
+            <parameters id="_3x-5p19AEfG2woV45ZWesg" name="id_report" direction="out"/>
+            <subViewComponentParts xsi:type="dop-extension:AddedVisualizationAttribute" id="_3x_gsF9AEfG2woV45ZWesg" name="Priorityreport" featureConcept="//@domainModel/@domainElements.1"/>
+            <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0"/>
+          </viewComponentParts>
+          <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0"/>
+        </viewElements>
+        <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_3x_gsl9AEfG2woV45ZWesg" name="Detail PriorityReport Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="/priorityreport/:id_report"/>
+        <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_3x_gs19AEfG2woV45ZWesg" name="Kembali">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_3x_gtF9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0">
+            <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElementEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElementEvents.0"/>
+        </viewElementEvents>
+        <viewElements xsi:type="dop-extension:ModifiedDetail" id="_3x_gtV9AEfG2woV45ZWesg" name="Detail PriorityReport">
+          <parameters id="_3x_gtl9AEfG2woV45ZWesg" name="id_report"/>
+          <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_3x_guF9AEfG2woV45ZWesg" name="Delete Priority Report">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_3x_guV9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1">
+              <parameterBindingGroup id="_3x_gul9AEfG2woV45ZWesg">
+                <parameterBindings id="_3x_gu19AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_3x_gt19AEfG2woV45ZWesg" name="Detail PriorityReport" uniformResourceIdentifier="call/priorityreport/detail">
+            <subViewComponentParts xsi:type="dop-extension:AddedVisualizationAttribute" id="_3x_gw19AEfG2woV45ZWesg" name="Priorityreport" featureConcept="//@domainModel/@domainElements.1"/>
+            <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewComponentParts.0"/>
+          </viewComponentParts>
+          <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0"/>
+        </viewElements>
+        <viewElements xsi:type="ext:IFMLWindow" id="_3x_gvl9AEfG2woV45ZWesg" name="Konfirmasi Hapus PriorityReport" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0" isModal="true">
+          <parameters id="_3x_gvF9AEfG2woV45ZWesg" name="id_report"/>
+          <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_3x_gv19AEfG2woV45ZWesg" name="Konfirmasi">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_3x_gwF9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2">
+              <parameterBindingGroup id="_3x_gwV9AEfG2woV45ZWesg">
+                <parameterBindings id="_3x_gwl9AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+        </viewElements>
+        <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedAction" id="_3x_gxF9AEfG2woV45ZWesg" name="Delete PriorityReport" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="DELETE"/>
+        <parameters id="_3x_gxV9AEfG2woV45ZWesg" name="id_report"/>
+        <actionEvents xsi:type="dop-extension:ModifiedActionEvent" id="_3x_gxl9AEfG2woV45ZWesg" name="then">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_3x_gx19AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0">
+            <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0"/>
+        </actionEvents>
+        <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_3yAHwF9AEfG2woV45ZWesg" name="Add PriorityReport Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="/priorityreport/add"/>
+        <viewElements xsi:type="dop-extension:ModifiedForm" id="_3yAHwV9AEfG2woV45ZWesg" name="Add PriorityReport">
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_3yAHwl9AEfG2woV45ZWesg" name="Submit">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_3yAHw19AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4">
+              <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_3yAHxF9AEfG2woV45ZWesg" name="Priorityreport">
+            <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="_3yAHxV9AEfG2woV45ZWesg" name="PriorityReport"/>
+          </viewComponentParts>
+          <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0"/>
+        </viewElements>
+        <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedAction" id="_3yAHxl9AEfG2woV45ZWesg" name="Save PriorityReport" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="POST"/>
+        <actionEvents xsi:type="dop-extension:ModifiedActionEvent" id="_3yAHx19AEfG2woV45ZWesg" name="then">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_3yAHyF9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0">
+            <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@actionEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@actionEvents.0"/>
+        </actionEvents>
+        <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_3yAHyV9AEfG2woV45ZWesg" name="Edit PriorityReport Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.1/@outInteractionFlows.0">
+        <annotations text="/priorityreport/:id_report/edit"/>
+        <viewElements xsi:type="dop-extension:ModifiedForm" id="_3yAHyl9AEfG2woV45ZWesg" name="Edit PriorityReport">
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_3yAHzV9AEfG2woV45ZWesg" name="Submit">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_3yAHzl9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6">
+              <parameterBindingGroup id="_3yAHz19AEfG2woV45ZWesg">
+                <parameterBindings id="_3yAH0F9AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@parameters.0"/>
+              </parameterBindingGroup>
+              <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_3yAHy19AEfG2woV45ZWesg" name="PriorityReport Data" uniformResourceIdentifier="call/priorityreport/detail">
+            <parameters id="_3yAHzF9AEfG2woV45ZWesg" name="id_report" direction="inout"/>
+            <subViewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_3yAH0V9AEfG2woV45ZWesg" name="Priorityreport">
+              <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="_3yAH0l9AEfG2woV45ZWesg" name="PriorityReport"/>
+            </subViewComponentParts>
+            <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewComponentParts.0"/>
+          </viewComponentParts>
+          <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0"/>
+        </viewElements>
+        <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedAction" id="_3yAH019AEfG2woV45ZWesg" name="Update PriorityReport" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="PUT"/>
+        <parameters id="_3yAH1F9AEfG2woV45ZWesg" name="id_report"/>
+        <actionEvents xsi:type="dop-extension:ModifiedActionEvent" id="_3yAH1V9AEfG2woV45ZWesg" name="then">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_3yAH1l9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0">
+            <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@actionEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@actionEvents.0"/>
+        </actionEvents>
+        <modifies href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6"/>
+      </interactionFlowModelElement>
+      <uses href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0"/>
+    </interactionFlowModelElements>
+  </interactionFlowModel>
+  <domainModel id="_3x-5ol9AEfG2woV45ZWesg">
+    <domainElements xsi:type="core:UMLDomainConcept" id="_3yAu0F9AEfG2woV45ZWesg" name="ReportImpl">
+      <classifier xsi:type="uml:Class" href="uml-dop.uml#_eyAEAFN5EfG6LY8PoXJ8DA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3x_gsV9AEfG2woV45ZWesg" name="PriorityReport">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_0nkXMFN7EfG6LY8PoXJ8DA"/>
+    </domainElements>
+  </domainModel>
+</core:IFMLModel>

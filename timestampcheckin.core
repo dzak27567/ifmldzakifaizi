@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<core:IFMLModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://www.omg.org/spec/20130218/core" xmlns:dop-extension="http://amanah.cs.ui.ac.id/ifml/dop" xmlns:ext="http://www.omg.org/spec/20130218/ext" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" id="_3ux0oF9AEfG2woV45ZWesg" name="uml-dop">
+  <interactionFlowModel id="_3ux0oV9AEfG2woV45ZWesg">
+    <interactionFlowModelElements xsi:type="dop-extension:DeltaModuleDefinition" id="_3ux0o19AEfG2woV45ZWesg" name="TimeStampCheckIn">
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_3uybsF9AEfG2woV45ZWesg" name="Table TimeStampCheckIn Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElementEvents.0/@outInteractionFlows.0 //@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0/@outInteractionFlows.0 //@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@actionEvents.0/@outInteractionFlows.0 //@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@actionEvents.0/@outInteractionFlows.0">
+        <annotations text="/timestampcheckin"/>
+        <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_3uybuF9AEfG2woV45ZWesg" name="Add TimeStamp CheckIn">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_3uybuV9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3">
+            <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0"/>
+        </viewElementEvents>
+        <viewElements xsi:type="dop-extension:ModifiedList" id="_3uybsV9AEfG2woV45ZWesg" name="Table TimeStampCheckIn">
+          <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_3uybtF9AEfG2woV45ZWesg" name="Detail TimeStamp CheckIn">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_3uybtV9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1">
+              <parameterBindingGroup id="_3uybtl9AEfG2woV45ZWesg">
+                <parameterBindings id="_3uybt19AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@parameters.0"/>
+              </parameterBindingGroup>
+              <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+            <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0"/>
+          </viewElementEvents>
+          <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_3uzp0V9AEfG2woV45ZWesg" name="Edit TimeStamp CheckIn">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_3uzp0l9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5">
+              <parameterBindingGroup id="_3uzp019AEfG2woV45ZWesg">
+                <parameterBindings id="_3uzp1F9AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0"/>
+              </parameterBindingGroup>
+              <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.2/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+            <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.2"/>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_3uybsl9AEfG2woV45ZWesg" name="timestampcheckin" uniformResourceIdentifier="call/timestampcheckin/list">
+            <parameters id="_3uybs19AEfG2woV45ZWesg" name="id_checkin" direction="out"/>
+            <subViewComponentParts xsi:type="dop-extension:AddedVisualizationAttribute" id="_3uzp1l9AEfG2woV45ZWesg" name="Timestamp" featureConcept="//@domainModel/@domainElements.1"/>
+            <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0"/>
+          </viewComponentParts>
+          <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0"/>
+        </viewElements>
+        <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_3u0Q4F9AEfG2woV45ZWesg" name="Detail TimeStampCheckIn Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="/timestampcheckin/:id_checkin"/>
+        <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_3u0Q4V9AEfG2woV45ZWesg" name="Kembali">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_3u0Q4l9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0">
+            <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElementEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElementEvents.0"/>
+        </viewElementEvents>
+        <viewElements xsi:type="dop-extension:ModifiedDetail" id="_3u0Q419AEfG2woV45ZWesg" name="Detail TimeStampCheckIn">
+          <parameters id="_3u0Q5F9AEfG2woV45ZWesg" name="id_checkin"/>
+          <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_3u0Q5l9AEfG2woV45ZWesg" name="Delete TimeStamp CheckIn">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_3u0Q519AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1">
+              <parameterBindingGroup id="_3u0Q6F9AEfG2woV45ZWesg">
+                <parameterBindings id="_3u0Q6V9AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_3u0Q5V9AEfG2woV45ZWesg" name="Detail TimeStampCheckIn" uniformResourceIdentifier="call/timestampcheckin/detail">
+            <subViewComponentParts xsi:type="dop-extension:AddedVisualizationAttribute" id="_3u038F9AEfG2woV45ZWesg" name="Timestamp" featureConcept="//@domainModel/@domainElements.1"/>
+            <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewComponentParts.0"/>
+          </viewComponentParts>
+          <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0"/>
+        </viewElements>
+        <viewElements xsi:type="ext:IFMLWindow" id="_3u0Q7F9AEfG2woV45ZWesg" name="Konfirmasi Hapus TimeStampCheckIn" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0" isModal="true">
+          <parameters id="_3u0Q6l9AEfG2woV45ZWesg" name="id_checkin"/>
+          <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_3u0Q7V9AEfG2woV45ZWesg" name="Konfirmasi">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_3u0Q7l9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2">
+              <parameterBindingGroup id="_3u0Q719AEfG2woV45ZWesg">
+                <parameterBindings id="_3u0Q8F9AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+        </viewElements>
+        <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedAction" id="_3u038V9AEfG2woV45ZWesg" name="Delete TimeStampCheckIn" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="DELETE"/>
+        <parameters id="_3u038l9AEfG2woV45ZWesg" name="id_checkin"/>
+        <actionEvents xsi:type="dop-extension:ModifiedActionEvent" id="_3u03819AEfG2woV45ZWesg" name="then">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_3u039F9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0">
+            <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0"/>
+        </actionEvents>
+        <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_3u039V9AEfG2woV45ZWesg" name="Add TimeStampCheckIn Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="/timestampcheckin/add"/>
+        <viewElements xsi:type="dop-extension:ModifiedForm" id="_3u039l9AEfG2woV45ZWesg" name="Add TimeStampCheckIn">
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_3u03919AEfG2woV45ZWesg" name="Submit">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_3u03-F9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4">
+              <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_3u03-V9AEfG2woV45ZWesg" name="Timestamp">
+            <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="_3u03-l9AEfG2woV45ZWesg" name="timestamp"/>
+          </viewComponentParts>
+          <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0"/>
+        </viewElements>
+        <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedAction" id="_3u1fAF9AEfG2woV45ZWesg" name="Save TimeStampCheckIn" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="POST"/>
+        <actionEvents xsi:type="dop-extension:ModifiedActionEvent" id="_3u1fAV9AEfG2woV45ZWesg" name="then">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_3u1fAl9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0">
+            <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@actionEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@actionEvents.0"/>
+        </actionEvents>
+        <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_3u1fA19AEfG2woV45ZWesg" name="Edit TimeStampCheckIn Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.1/@outInteractionFlows.0">
+        <annotations text="/timestampcheckin/:id_checkin/edit"/>
+        <viewElements xsi:type="dop-extension:ModifiedForm" id="_3u1fBF9AEfG2woV45ZWesg" name="Edit TimeStampCheckIn">
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_3u1fB19AEfG2woV45ZWesg" name="Submit">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_3u1fCF9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6">
+              <parameterBindingGroup id="_3u1fCV9AEfG2woV45ZWesg">
+                <parameterBindings id="_3u1fCl9AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@parameters.0"/>
+              </parameterBindingGroup>
+              <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_3u1fBV9AEfG2woV45ZWesg" name="TimeStampCheckIn Data" uniformResourceIdentifier="call/timestampcheckin/detail">
+            <parameters id="_3u1fBl9AEfG2woV45ZWesg" name="id_checkin" direction="inout"/>
+            <subViewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_3u1fC19AEfG2woV45ZWesg" name="Timestamp">
+              <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="_3u1fDF9AEfG2woV45ZWesg" name="timestamp"/>
+            </subViewComponentParts>
+            <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewComponentParts.0"/>
+          </viewComponentParts>
+          <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0"/>
+        </viewElements>
+        <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedAction" id="_3u1fDV9AEfG2woV45ZWesg" name="Update TimeStampCheckIn" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="PUT"/>
+        <parameters id="_3u1fDl9AEfG2woV45ZWesg" name="id_checkin"/>
+        <actionEvents xsi:type="dop-extension:ModifiedActionEvent" id="_3u1fD19AEfG2woV45ZWesg" name="then">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_3u1fEF9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0">
+            <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@actionEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@actionEvents.0"/>
+        </actionEvents>
+        <modifies href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6"/>
+      </interactionFlowModelElement>
+      <uses href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0"/>
+    </interactionFlowModelElements>
+  </interactionFlowModel>
+  <domainModel id="_3ux0ol9AEfG2woV45ZWesg">
+    <domainElements xsi:type="core:UMLDomainConcept" id="_3u1fEV9AEfG2woV45ZWesg" name="CheckInImpl">
+      <classifier xsi:type="uml:Class" href="uml-dop.uml#_-e9LsFN-EfGIgMAuQAXF3g"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3uzp119AEfG2woV45ZWesg" name="timestamp">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_FTk6IFN_EfGIgMAuQAXF3g"/>
+    </domainElements>
+  </domainModel>
+</core:IFMLModel>

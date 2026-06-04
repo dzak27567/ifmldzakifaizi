@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<core:IFMLModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://www.omg.org/spec/20130218/core" xmlns:ext="http://www.omg.org/spec/20130218/ext" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" id="_3gPCUF9AEfG2woV45ZWesg" name="uml-dop">
+  <interactionFlowModel id="_3gPCUV9AEfG2woV45ZWesg">
+    <interactionFlowModelElements xsi:type="core:ModuleDefinition" id="_3gPCU19AEfG2woV45ZWesg" name="EventCreation">
+      <interactionFlowModelElement xsi:type="core:ViewContainer" id="VC_EventCreation" name="Table EventCreation Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0/@outInteractionFlows.0 //@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElementEvents.0/@outInteractionFlows.0 //@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@actionEvents.0/@outInteractionFlows.0 //@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@actionEvents.0/@outInteractionFlows.0">
+        <annotations text="/eventcreation"/>
+        <viewElementEvents id="_3gPCcF9AEfG2woV45ZWesg" name="Add Event">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_3gPCcV9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3"/>
+        </viewElementEvents>
+        <viewElements xsi:type="ext:List" id="_3gPCVV9AEfG2woV45ZWesg" name="Table EventCreation">
+          <viewElementEvents id="_3gPCWV9AEfG2woV45ZWesg" name="Detail Event">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_3gPCWl9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1">
+              <parameterBindingGroup id="_3gPCW19AEfG2woV45ZWesg">
+                <parameterBindings id="_3gPCXF9AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewComponentParts.0/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewElementEvents id="_3gPCXV9AEfG2woV45ZWesg" name="Delete Event">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_3gPCXl9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.1">
+              <parameterBindingGroup id="_3gPCX19AEfG2woV45ZWesg">
+                <parameterBindings id="_3gPCYF9AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.1/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewElementEvents id="_3gPCeV9AEfG2woV45ZWesg" name="Edit Event">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_3gPCel9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5">
+              <parameterBindingGroup id="_3gPCe19AEfG2woV45ZWesg">
+                <parameterBindings id="_3gPCfF9AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewComponentParts.0/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="core:DataBinding" id="_3gPCVl9AEfG2woV45ZWesg" name="List EventCreation" uniformResourceIdentifier="call/eventcreation/list">
+            <parameters id="_3gPCV19AEfG2woV45ZWesg" name="id_eventcreation" direction="out"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3gPpYF9AEfG2woV45ZWesg" name="Eventid" featureConcept="//@domainModel/@domainElements.1"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3gPpYl9AEfG2woV45ZWesg" name="Startdate" featureConcept="//@domainModel/@domainElements.2"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3gPpZF9AEfG2woV45ZWesg" name="Enddate" featureConcept="//@domainModel/@domainElements.3"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3gPpZl9AEfG2woV45ZWesg" name="Capacity" featureConcept="//@domainModel/@domainElements.4"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3gPpaF9AEfG2woV45ZWesg" name="Name" featureConcept="//@domainModel/@domainElements.5"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3gPpal9AEfG2woV45ZWesg" name="Location" featureConcept="//@domainModel/@domainElements.6"/>
+          </viewComponentParts>
+        </viewElements>
+        <viewElements xsi:type="ext:IFMLWindow" id="_3gPCYV9AEfG2woV45ZWesg" name="Konfirmasi Hapus EventCreation" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.1/@outInteractionFlows.0" isModal="true">
+          <parameters id="_3gPCWF9AEfG2woV45ZWesg" name="id_eventcreation"/>
+          <viewElementEvents id="_3gPCYl9AEfG2woV45ZWesg" name="Konfirmasi">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_3gPCY19AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2">
+              <parameterBindingGroup id="_3gPCZF9AEfG2woV45ZWesg">
+                <parameterBindings id="_3gPCZV9AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.1/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+        </viewElements>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:ViewContainer" id="_3gPCal9AEfG2woV45ZWesg" name="Detail EventCreation Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="/eventcreation/:id_eventcreation"/>
+        <viewElementEvents id="_3gPCa19AEfG2woV45ZWesg" name="Kembali">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_3gPCbF9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </viewElementEvents>
+        <viewElements xsi:type="ext:Details" id="_3gPCbV9AEfG2woV45ZWesg" name="Detail EventCreation">
+          <viewComponentParts xsi:type="core:DataBinding" id="_3gPCb19AEfG2woV45ZWesg" name="Detail EventCreation" uniformResourceIdentifier="call/eventcreation/detail">
+            <parameters id="_3gPCbl9AEfG2woV45ZWesg" name="id_eventcreation"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3gTTwF9AEfG2woV45ZWesg" name="Eventid" featureConcept="//@domainModel/@domainElements.1"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3gTTwV9AEfG2woV45ZWesg" name="Startdate" featureConcept="//@domainModel/@domainElements.2"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3gTTwl9AEfG2woV45ZWesg" name="Enddate" featureConcept="//@domainModel/@domainElements.3"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3gTTw19AEfG2woV45ZWesg" name="Capacity" featureConcept="//@domainModel/@domainElements.4"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3gTTxF9AEfG2woV45ZWesg" name="Name" featureConcept="//@domainModel/@domainElements.5"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3gTTxV9AEfG2woV45ZWesg" name="Location" featureConcept="//@domainModel/@domainElements.6"/>
+          </viewComponentParts>
+        </viewElements>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:IFMLAction" id="_3gPCZl9AEfG2woV45ZWesg" name="Delete EventCreation" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.1/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="DELETE"/>
+        <parameters id="_3gPCZ19AEfG2woV45ZWesg" name="id_eventcreation"/>
+        <actionEvents id="_3gPCaF9AEfG2woV45ZWesg" name="then">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_3gPCaV9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </actionEvents>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:ViewContainer" id="_3gPCcl9AEfG2woV45ZWesg" name="Add EventCreation Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="/eventcreation/add"/>
+        <viewElements xsi:type="ext:Form" id="_3gPCc19AEfG2woV45ZWesg" name="Add EventCreation">
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_3gPCdF9AEfG2woV45ZWesg" name="Submit">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_3gPCdV9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4"/>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="ext:SimpleField" id="_3gTTyF9AEfG2woV45ZWesg" name="Startdate">
+            <annotations text="required"/>
+            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_3gTTyV9AEfG2woV45ZWesg" name="startDate"/>
+          </viewComponentParts>
+          <viewComponentParts xsi:type="ext:SimpleField" id="_3gT60F9AEfG2woV45ZWesg" name="Enddate">
+            <annotations text="required"/>
+            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_3gT60V9AEfG2woV45ZWesg" name="endDate"/>
+          </viewComponentParts>
+          <viewComponentParts xsi:type="ext:SimpleField" id="_3gT60l9AEfG2woV45ZWesg" name="Capacity">
+            <annotations text="required"/>
+            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_3gT6019AEfG2woV45ZWesg" name="capacity"/>
+          </viewComponentParts>
+          <viewComponentParts xsi:type="ext:SimpleField" id="_3gT61F9AEfG2woV45ZWesg" name="Name">
+            <annotations text="required"/>
+            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_3gT61V9AEfG2woV45ZWesg" name="name"/>
+          </viewComponentParts>
+          <viewComponentParts xsi:type="ext:SimpleField" id="_3gT61l9AEfG2woV45ZWesg" name="Location">
+            <annotations text="required"/>
+            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_3gT6119AEfG2woV45ZWesg" name="location"/>
+          </viewComponentParts>
+        </viewElements>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:IFMLAction" id="_3gPCdl9AEfG2woV45ZWesg" name="Save EventCreation" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="POST"/>
+        <actionEvents id="_3gPCd19AEfG2woV45ZWesg" name="then">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_3gPCeF9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </actionEvents>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:ViewContainer" id="_3gPCfV9AEfG2woV45ZWesg" name="Edit EventCreation Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.2/@outInteractionFlows.0">
+        <annotations text="/eventcreation/:id_eventcreation/edit"/>
+        <viewElements xsi:type="ext:Form" id="_3gPCfl9AEfG2woV45ZWesg" name="Edit EventCreation">
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_3gPCgV9AEfG2woV45ZWesg" name="Submit">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_3gPCgl9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6">
+              <parameterBindingGroup id="_3gPCg19AEfG2woV45ZWesg">
+                <parameterBindings id="_3gPChF9AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="core:DataBinding" id="_3gPCf19AEfG2woV45ZWesg" name="EventCreation Data" uniformResourceIdentifier="call/eventcreation/detail">
+            <parameters id="_3gPCgF9AEfG2woV45ZWesg" name="id_eventcreation" direction="inout"/>
+            <subViewComponentParts xsi:type="ext:SimpleField" id="_3gT62l9AEfG2woV45ZWesg" name="Startdate">
+              <annotations text="required"/>
+              <subViewComponentParts xsi:type="ext:IFMLSlot" id="_3gT6219AEfG2woV45ZWesg" name="startDate"/>
+            </subViewComponentParts>
+            <subViewComponentParts xsi:type="ext:SimpleField" id="_3gT63F9AEfG2woV45ZWesg" name="Enddate">
+              <annotations text="required"/>
+              <subViewComponentParts xsi:type="ext:IFMLSlot" id="_3gT63V9AEfG2woV45ZWesg" name="endDate"/>
+            </subViewComponentParts>
+            <subViewComponentParts xsi:type="ext:SimpleField" id="_3gUh4F9AEfG2woV45ZWesg" name="Capacity">
+              <annotations text="required"/>
+              <subViewComponentParts xsi:type="ext:IFMLSlot" id="_3gUh4V9AEfG2woV45ZWesg" name="capacity"/>
+            </subViewComponentParts>
+            <subViewComponentParts xsi:type="ext:SimpleField" id="_3gUh4l9AEfG2woV45ZWesg" name="Name">
+              <annotations text="required"/>
+              <subViewComponentParts xsi:type="ext:IFMLSlot" id="_3gUh419AEfG2woV45ZWesg" name="name"/>
+            </subViewComponentParts>
+            <subViewComponentParts xsi:type="ext:SimpleField" id="_3gUh5F9AEfG2woV45ZWesg" name="Location">
+              <annotations text="required"/>
+              <subViewComponentParts xsi:type="ext:IFMLSlot" id="_3gUh5V9AEfG2woV45ZWesg" name="location"/>
+            </subViewComponentParts>
+          </viewComponentParts>
+        </viewElements>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:IFMLAction" id="_3gPChV9AEfG2woV45ZWesg" name="Update EventCreation" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="PUT"/>
+        <parameters id="_3gPChl9AEfG2woV45ZWesg" name="id_eventcreation"/>
+        <actionEvents id="_3gPCh19AEfG2woV45ZWesg" name="then">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_3gPCiF9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </actionEvents>
+      </interactionFlowModelElement>
+    </interactionFlowModelElements>
+  </interactionFlowModel>
+  <domainModel id="_3gPCUl9AEfG2woV45ZWesg">
+    <domainElements xsi:type="core:UMLDomainConcept" id="_3gUh5l9AEfG2woV45ZWesg" name="EventCreationImpl">
+      <classifier xsi:type="uml:Class" href="uml-dop.uml#_QNvkkEMLEfGD1KWMcrYNXA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3gPpYV9AEfG2woV45ZWesg" name="eventId">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_oteC0EMLEfGD1KWMcrYNXA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3gPpY19AEfG2woV45ZWesg" name="startDate">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_-apg8EMLEfGD1KWMcrYNXA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3gPpZV9AEfG2woV45ZWesg" name="endDate">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_Z5liUEMMEfGD1KWMcrYNXA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3gPpZ19AEfG2woV45ZWesg" name="capacity">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_d4x7wEMMEfGD1KWMcrYNXA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3gPpaV9AEfG2woV45ZWesg" name="name">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_iqQGsEMMEfGD1KWMcrYNXA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3gPpa19AEfG2woV45ZWesg" name="location">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_o5yLEEMMEfGD1KWMcrYNXA"/>
+    </domainElements>
+  </domainModel>
+</core:IFMLModel>

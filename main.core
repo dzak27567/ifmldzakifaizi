@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<core:IFMLModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://www.omg.org/spec/20130218/core" xmlns:dop-extension="http://amanah.cs.ui.ac.id/ifml/dop" xmlns:ext="http://www.omg.org/spec/20130218/ext" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" id="_3zjm8F9AEfG2woV45ZWesg" name="uml-dop">
+  <interactionFlowModel id="_3zjm8V9AEfG2woV45ZWesg">
+    <interactionFlowModelElements xsi:type="core:ViewContainer" id="_3zjm819AEfG2woV45ZWesg" name="Home" isDefault="true" isXOR="true">
+      <annotations text="/"/>
+    </interactionFlowModelElements>
+    <interactionFlowModelElements xsi:type="ext:IFMLMenu" id="_3zjm9F9AEfG2woV45ZWesg" name="CheckIn">
+      <annotations text="CheckIn"/>
+      <viewElementEvents id="_3zjm9V9AEfG2woV45ZWesg" name="CheckIn">
+        <outInteractionFlows xsi:type="core:NavigationFlow" id="_3zjm9l9AEfG2woV45ZWesg">
+          <targetInteractionFlowElement xsi:type="core:ViewContainer" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </outInteractionFlows>
+      </viewElementEvents>
+    </interactionFlowModelElements>
+    <interactionFlowModelElements xsi:type="ext:IFMLMenu" id="_3zjm919AEfG2woV45ZWesg" name="EventCreation">
+      <annotations text="EventCreation"/>
+      <viewElementEvents id="_3zjm-F9AEfG2woV45ZWesg" name="EventCreation">
+        <outInteractionFlows xsi:type="core:NavigationFlow" id="_3zjm-V9AEfG2woV45ZWesg">
+          <targetInteractionFlowElement xsi:type="core:ViewContainer" href="eventcreation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </outInteractionFlows>
+      </viewElementEvents>
+    </interactionFlowModelElements>
+    <interactionFlowModelElements xsi:type="ext:IFMLMenu" id="_3zkOAF9AEfG2woV45ZWesg" name="AttendeeManagement">
+      <annotations text="AttendeeManagement"/>
+      <viewElementEvents id="_3zkOAV9AEfG2woV45ZWesg" name="AttendeeManagement">
+        <outInteractionFlows xsi:type="core:NavigationFlow" id="_3zkOAl9AEfG2woV45ZWesg">
+          <targetInteractionFlowElement xsi:type="core:ViewContainer" href="attendeemanagement.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </outInteractionFlows>
+      </viewElementEvents>
+    </interactionFlowModelElements>
+    <interactionFlowModelElements xsi:type="ext:IFMLMenu" id="_3zkOA19AEfG2woV45ZWesg" name="Report">
+      <annotations text="Report"/>
+      <viewElementEvents id="_3zkOBF9AEfG2woV45ZWesg" name="Report">
+        <outInteractionFlows xsi:type="core:NavigationFlow" id="_3zkOBV9AEfG2woV45ZWesg">
+          <targetInteractionFlowElement xsi:type="core:ViewContainer" href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </outInteractionFlows>
+      </viewElementEvents>
+    </interactionFlowModelElements>
+    <interactionFlowModelElements xsi:type="ext:IFMLMenu" id="_3zkOBl9AEfG2woV45ZWesg" name="Review">
+      <annotations text="Review"/>
+      <viewElementEvents id="_3zkOB19AEfG2woV45ZWesg" name="Review">
+        <outInteractionFlows xsi:type="core:NavigationFlow" id="_3zkOCF9AEfG2woV45ZWesg">
+          <targetInteractionFlowElement xsi:type="core:ViewContainer" href="review.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </outInteractionFlows>
+      </viewElementEvents>
+    </interactionFlowModelElements>
+    <interactionFlowModelElements xsi:type="ext:IFMLMenu" id="_3zkOCV9AEfG2woV45ZWesg" name="TimeStampCheckIn">
+      <annotations text="TimeStampCheckIn"/>
+      <viewElementEvents id="_3zkOCl9AEfG2woV45ZWesg" name="TimeStampCheckIn">
+        <outInteractionFlows xsi:type="core:NavigationFlow" id="_3zkOC19AEfG2woV45ZWesg">
+          <targetInteractionFlowElement xsi:type="dop-extension:ModifiedViewContainer" href="timestampcheckin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </outInteractionFlows>
+      </viewElementEvents>
+    </interactionFlowModelElements>
+    <interactionFlowModelElements xsi:type="ext:IFMLMenu" id="_3zkODF9AEfG2woV45ZWesg" name="PriorityReport">
+      <annotations text="PriorityReport"/>
+      <viewElementEvents id="_3zkODV9AEfG2woV45ZWesg" name="PriorityReport">
+        <outInteractionFlows xsi:type="core:NavigationFlow" id="_3zkODl9AEfG2woV45ZWesg">
+          <targetInteractionFlowElement xsi:type="dop-extension:ModifiedViewContainer" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </outInteractionFlows>
+      </viewElementEvents>
+    </interactionFlowModelElements>
+  </interactionFlowModel>
+  <domainModel id="_3zjm8l9AEfG2woV45ZWesg">
+    <domainElements xsi:type="core:UMLDomainConcept" id="_3zkOD19AEfG2woV45ZWesg" name="CheckInImpl">
+      <classifier xsi:type="uml:Class" href="uml-dop.uml#_Z6wdcEMAEfG1Y49jyyuFTQ"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOEF9AEfG2woV45ZWesg" name="checkInId">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_kf_90EMAEfG1Y49jyyuFTQ"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOEV9AEfG2woV45ZWesg" name="attended">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_ED5pcEMBEfG1Y49jyyuFTQ"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOEl9AEfG2woV45ZWesg" name="attendeeId">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_iWQGsF1lEfG7s7BQH0kx9g"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_3zkOE19AEfG2woV45ZWesg" name="EventCreationImpl">
+      <classifier xsi:type="uml:Class" href="uml-dop.uml#_QNvkkEMLEfGD1KWMcrYNXA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOFF9AEfG2woV45ZWesg" name="eventId">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_oteC0EMLEfGD1KWMcrYNXA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOFV9AEfG2woV45ZWesg" name="startDate">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_-apg8EMLEfGD1KWMcrYNXA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOFl9AEfG2woV45ZWesg" name="endDate">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_Z5liUEMMEfGD1KWMcrYNXA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOF19AEfG2woV45ZWesg" name="capacity">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_d4x7wEMMEfGD1KWMcrYNXA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOGF9AEfG2woV45ZWesg" name="name">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_iqQGsEMMEfGD1KWMcrYNXA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOGV9AEfG2woV45ZWesg" name="location">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_o5yLEEMMEfGD1KWMcrYNXA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_3zkOGl9AEfG2woV45ZWesg" name="AttendeeManagementImpl">
+      <classifier xsi:type="uml:Class" href="uml-dop.uml#_HMX_0EMNEfGD1KWMcrYNXA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOG19AEfG2woV45ZWesg" name="attendeeId">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_g6-sAEMNEfGD1KWMcrYNXA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOHF9AEfG2woV45ZWesg" name="phoneNumber">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_IIXmoEMQEfGL-cguweMm8g"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOHV9AEfG2woV45ZWesg" name="email">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_GM1kQEiFEfGJlqplkR1iEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOHl9AEfG2woV45ZWesg" name="eventId">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_tUVd0F52EfGOSraGFRGx0w"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_3zkOH19AEfG2woV45ZWesg" name="ReportImpl">
+      <classifier xsi:type="uml:Class" href="uml-dop.uml#_GN0jEEiCEfGJlqplkR1iEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOIF9AEfG2woV45ZWesg" name="reportId">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_UeGKwEiCEfGJlqplkR1iEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOIV9AEfG2woV45ZWesg" name="eventId">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_O5xUoEiEEfGJlqplkR1iEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOIl9AEfG2woV45ZWesg" name="totalAttendee">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_SCsNYEiEEfGJlqplkR1iEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOI19AEfG2woV45ZWesg" name="totalRevenue">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_YVmV4EiEEfGJlqplkR1iEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOJF9AEfG2woV45ZWesg" name="summary">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_dr-ksEiEEfGJlqplkR1iEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_3zkOJV9AEfG2woV45ZWesg" name="ReviewImpl">
+      <classifier xsi:type="uml:Class" href="uml-dop.uml#_1Dhk0EiCEfGJlqplkR1iEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOJl9AEfG2woV45ZWesg" name="reviewId">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#__pA80EiCEfGJlqplkR1iEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOJ19AEfG2woV45ZWesg" name="eventId">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_rgXXEEiDEfGJlqplkR1iEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOKF9AEfG2woV45ZWesg" name="attendeeId">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_4k49UEiDEfGJlqplkR1iEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOKV9AEfG2woV45ZWesg" name="rating">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_-pAb4EiDEfGJlqplkR1iEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOKl9AEfG2woV45ZWesg" name="comment">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_DyL8MEiEEfGJlqplkR1iEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_3zkOK19AEfG2woV45ZWesg" name="CheckInImpl">
+      <classifier xsi:type="uml:Class" href="uml-dop.uml#_-e9LsFN-EfGIgMAuQAXF3g"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOLF9AEfG2woV45ZWesg" name="timestamp">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_FTk6IFN_EfGIgMAuQAXF3g"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_3zkOLV9AEfG2woV45ZWesg" name="ReportImpl">
+      <classifier xsi:type="uml:Class" href="uml-dop.uml#_eyAEAFN5EfG6LY8PoXJ8DA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3zkOLl9AEfG2woV45ZWesg" name="PriorityReport">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_0nkXMFN7EfG6LY8PoXJ8DA"/>
+    </domainElements>
+  </domainModel>
+  <interactionFlowModelViewpoint id="_cQioVF-4EfGS5otshD36jw" name="Save Attendee">
+    <interactionFlowModelElements xsi:type="ext:Form" href="attendeemanagement.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0"/>
+    <interactionFlowModelElements xsi:type="core:ViewElementEvent" href="attendeemanagement.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_g1LJxF-7EfGH1_3fPz3k9w" name="Update Attendee">
+    <interactionFlowModelElements xsi:type="core:ViewElementEvent" href="attendeemanagement.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.2"/>
+    <interactionFlowModelElements xsi:type="ext:Form" href="attendeemanagement.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_ZbmetF-8EfGH1_3fPz3k9w" name="Delete Attendee">
+    <interactionFlowModelElements xsi:type="core:ViewElementEvent" href="attendeemanagement.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.1"/>
+    <interactionFlowModelElements xsi:type="ext:IFMLWindow" href="attendeemanagement.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.1"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_bjIy9F-8EfGH1_3fPz3k9w" name="Detail Attendee">
+    <interactionFlowModelElements xsi:type="core:ViewElementEvent" href="attendeemanagement.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0"/>
+    <interactionFlowModelElements xsi:type="ext:Details" href="attendeemanagement.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_LiOepF-9EfGH1_3fPz3k9w" name="Save CheckIn">
+    <interactionFlowModelElements xsi:type="core:ViewElementEvent" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0"/>
+    <interactionFlowModelElements xsi:type="ext:Form" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_N-lzZF-9EfGH1_3fPz3k9w" name="Update CheckIn">
+    <interactionFlowModelElements xsi:type="core:ViewElementEvent" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.2"/>
+    <interactionFlowModelElements xsi:type="ext:Form" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_OvDnBF-9EfGH1_3fPz3k9w" name="Delete CheckIn">
+    <interactionFlowModelElements xsi:type="core:ViewElementEvent" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.1"/>
+    <interactionFlowModelElements xsi:type="ext:IFMLWindow" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.1"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_PPL4lF-9EfGH1_3fPz3k9w" name="Detail CheckIn">
+    <interactionFlowModelElements xsi:type="core:ViewElementEvent" href="checkin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0"/>
+    <interactionFlowModelElements xsi:type="ext:Details" href="eventcreation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_oglEVF-9EfGH1_3fPz3k9w" name="Save Event">
+    <interactionFlowModelElements xsi:type="ext:Form" href="eventcreation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0"/>
+    <interactionFlowModelElements xsi:type="core:ViewElementEvent" href="eventcreation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_P1BQFF_qEfGH1_3fPz3k9w" name=" Update Event">
+    <interactionFlowModelElements xsi:type="ext:Form" href="eventcreation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0"/>
+    <interactionFlowModelElements xsi:type="core:ViewElementEvent" href="eventcreation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.2"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_QgM7FF_qEfGH1_3fPz3k9w" name="Delete Event">
+    <interactionFlowModelElements xsi:type="core:ViewElementEvent" href="eventcreation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.1"/>
+    <interactionFlowModelElements xsi:type="ext:IFMLWindow" href="eventcreation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.1"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_RO7CRF_qEfGH1_3fPz3k9w" name="Detail Event">
+    <interactionFlowModelElements xsi:type="ext:Details" href="eventcreation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0"/>
+    <interactionFlowModelElements xsi:type="core:ViewElementEvent" href="eventcreation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_LeNV9F_sEfGH1_3fPz3k9w" name="Save Priority Report">
+    <interactionFlowModelElements xsi:type="dop-extension:ModifiedForm" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0"/>
+    <interactionFlowModelElements xsi:type="dop-extension:ModifiedViewElementEvent" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_MCYaBF_sEfGH1_3fPz3k9w" name="Update Priority Report">
+    <interactionFlowModelElements xsi:type="dop-extension:ModifiedForm" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0"/>
+    <interactionFlowModelElements xsi:type="dop-extension:ModifiedViewElementEvent" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.1"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_MxRgVF_sEfGH1_3fPz3k9w" name="Delete Priority Report">
+    <interactionFlowModelElements xsi:type="dop-extension:ModifiedViewElementEvent" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewElementEvents.0"/>
+    <interactionFlowModelElements xsi:type="ext:IFMLWindow" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_PZccdF_sEfGH1_3fPz3k9w" name="Detail Priority Report">
+    <interactionFlowModelElements xsi:type="dop-extension:ModifiedViewElementEvent" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0"/>
+    <interactionFlowModelElements xsi:type="dop-extension:ModifiedViewContainer" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1"/>
+    <interactionFlowModelElements xsi:type="dop-extension:ModifiedDetail" href="priorityreport.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_7x-mRF_uEfGH1_3fPz3k9w" name="Save Report">
+    <interactionFlowModelElements xsi:type="ext:Form" href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0"/>
+    <interactionFlowModelElements xsi:type="core:ViewElementEvent" href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_8XKW9F_uEfGH1_3fPz3k9w" name="Update Report">
+    <interactionFlowModelElements xsi:type="ext:Form" href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0"/>
+    <interactionFlowModelElements xsi:type="core:ViewElementEvent" href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.2"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_8-SBVF_uEfGH1_3fPz3k9w" name="Delete Report">
+    <interactionFlowModelElements xsi:type="core:ViewElementEvent" href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.1"/>
+    <interactionFlowModelElements xsi:type="ext:IFMLWindow" href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.1"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_9ZSiVF_uEfGH1_3fPz3k9w" name="Detail Report">
+    <interactionFlowModelElements xsi:type="core:ViewElementEvent" href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0"/>
+    <interactionFlowModelElements xsi:type="ext:Details" href="report.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="__TwjlF_xEfGH1_3fPz3k9w" name="Save Review">
+    <interactionFlowModelElements xsi:type="ext:Form" href="review.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0"/>
+    <interactionFlowModelElements xsi:type="core:ViewElementEvent" href="review.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_BORIdF_yEfGH1_3fPz3k9w" name="Update Review">
+    <interactionFlowModelElements xsi:type="core:ViewElementEvent" href="review.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.2"/>
+    <interactionFlowModelElements xsi:type="ext:Form" href="review.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_BzCCZF_yEfGH1_3fPz3k9w" name="Delete Review">
+    <interactionFlowModelElements xsi:type="core:ViewElementEvent" href="review.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.1"/>
+    <interactionFlowModelElements xsi:type="ext:IFMLWindow" href="review.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.1"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_CZAdRF_yEfGH1_3fPz3k9w" name="Detail Review">
+    <interactionFlowModelElements xsi:type="core:ViewElementEvent" href="review.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0"/>
+    <interactionFlowModelElements xsi:type="ext:Details" href="review.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_ydjQtF_yEfGH1_3fPz3k9w" name="Save TimeStamp CheckIn">
+    <interactionFlowModelElements xsi:type="dop-extension:ModifiedForm" href="timestampcheckin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0"/>
+    <interactionFlowModelElements xsi:type="dop-extension:ModifiedViewElementEvent" href="timestampcheckin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_zwCzVF_yEfGH1_3fPz3k9w" name="Update TImeStamp CheckIn">
+    <interactionFlowModelElements xsi:type="dop-extension:ModifiedForm" href="timestampcheckin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0"/>
+    <interactionFlowModelElements xsi:type="dop-extension:ModifiedViewElementEvent" href="timestampcheckin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.1"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_0RXXtF_yEfGH1_3fPz3k9w" name="Delete TImeStamp CheckIn">
+    <interactionFlowModelElements xsi:type="dop-extension:ModifiedViewElementEvent" href="timestampcheckin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewElementEvents.0"/>
+    <interactionFlowModelElements xsi:type="ext:IFMLWindow" href="timestampcheckin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_1Ry59F_yEfGH1_3fPz3k9w" name="Detail TimeStamp CheckIn">
+    <interactionFlowModelElements xsi:type="dop-extension:ModifiedViewElementEvent" href="timestampcheckin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0"/>
+    <interactionFlowModelElements xsi:type="dop-extension:ModifiedDetail" href="timestampcheckin.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0"/>
+  </interactionFlowModelViewpoint>
+  <interactionFlowModelViewpoint id="_R2iQVF_0EfGH1_3fPz3k9w" name="See Attendee" interactionFlowModelElements="//@interactionFlowModel/@interactionFlowModelElements.3 //@interactionFlowModel/@interactionFlowModelElements.3/@viewElementEvents.0"/>
+  <interactionFlowModelViewpoint id="_aRXHlF_0EfGH1_3fPz3k9w" name="See CheckIn" interactionFlowModelElements="//@interactionFlowModel/@interactionFlowModelElements.1 //@interactionFlowModel/@interactionFlowModelElements.1/@viewElementEvents.0"/>
+</core:IFMLModel>

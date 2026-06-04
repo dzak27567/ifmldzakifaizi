@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<core:IFMLModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://www.omg.org/spec/20130218/core" xmlns:ext="http://www.omg.org/spec/20130218/ext" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" id="_3rkvoF9AEfG2woV45ZWesg" name="uml-dop">
+  <interactionFlowModel id="_3rkvoV9AEfG2woV45ZWesg">
+    <interactionFlowModelElements xsi:type="core:ModuleDefinition" id="_3rkvo19AEfG2woV45ZWesg" name="Review">
+      <interactionFlowModelElement xsi:type="core:ViewContainer" id="VC_Review" name="Table Review Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0/@outInteractionFlows.0 //@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElementEvents.0/@outInteractionFlows.0 //@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@actionEvents.0/@outInteractionFlows.0 //@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@actionEvents.0/@outInteractionFlows.0">
+        <annotations text="/review"/>
+        <viewElementEvents id="_3rkvwF9AEfG2woV45ZWesg" name="Add Review">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_3rkvwV9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3"/>
+        </viewElementEvents>
+        <viewElements xsi:type="ext:List" id="_3rkvpV9AEfG2woV45ZWesg" name="Table Review">
+          <viewElementEvents id="_3rkvqV9AEfG2woV45ZWesg" name="Detail Review">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_3rkvql9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1">
+              <parameterBindingGroup id="_3rkvq19AEfG2woV45ZWesg">
+                <parameterBindings id="_3rkvrF9AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewComponentParts.0/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewElementEvents id="_3rkvrV9AEfG2woV45ZWesg" name="Delete Review">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_3rkvrl9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.1">
+              <parameterBindingGroup id="_3rkvr19AEfG2woV45ZWesg">
+                <parameterBindings id="_3rkvsF9AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.1/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewElementEvents id="_3rkvyV9AEfG2woV45ZWesg" name="Edit Review">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_3rkvyl9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5">
+              <parameterBindingGroup id="_3rkvy19AEfG2woV45ZWesg">
+                <parameterBindings id="_3rkvzF9AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewComponentParts.0/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="core:DataBinding" id="_3rkvpl9AEfG2woV45ZWesg" name="List Review" uniformResourceIdentifier="call/review/list">
+            <parameters id="_3rkvp19AEfG2woV45ZWesg" name="id_review" direction="out"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3rlWsF9AEfG2woV45ZWesg" name="Reviewid" featureConcept="//@domainModel/@domainElements.1"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3rlWsl9AEfG2woV45ZWesg" name="Eventid" featureConcept="//@domainModel/@domainElements.2"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3rlWtF9AEfG2woV45ZWesg" name="Attendeeid" featureConcept="//@domainModel/@domainElements.3"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3rlWtl9AEfG2woV45ZWesg" name="Rating" featureConcept="//@domainModel/@domainElements.4"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3rlWuF9AEfG2woV45ZWesg" name="Comment" featureConcept="//@domainModel/@domainElements.5"/>
+          </viewComponentParts>
+        </viewElements>
+        <viewElements xsi:type="ext:IFMLWindow" id="_3rkvsV9AEfG2woV45ZWesg" name="Konfirmasi Hapus Review" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.1/@outInteractionFlows.0" isModal="true">
+          <parameters id="_3rkvqF9AEfG2woV45ZWesg" name="id_review"/>
+          <viewElementEvents id="_3rkvsl9AEfG2woV45ZWesg" name="Konfirmasi">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_3rkvs19AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2">
+              <parameterBindingGroup id="_3rkvtF9AEfG2woV45ZWesg">
+                <parameterBindings id="_3rkvtV9AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.1/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+        </viewElements>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:ViewContainer" id="_3rkvul9AEfG2woV45ZWesg" name="Detail Review Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="/review/:id_review"/>
+        <viewElementEvents id="_3rkvu19AEfG2woV45ZWesg" name="Kembali">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_3rkvvF9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </viewElementEvents>
+        <viewElements xsi:type="ext:Details" id="_3rkvvV9AEfG2woV45ZWesg" name="Detail Review">
+          <viewComponentParts xsi:type="core:DataBinding" id="_3rkvv19AEfG2woV45ZWesg" name="Detail Review" uniformResourceIdentifier="call/review/detail">
+            <parameters id="_3rkvvl9AEfG2woV45ZWesg" name="id_review"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3rpBEF9AEfG2woV45ZWesg" name="Reviewid" featureConcept="//@domainModel/@domainElements.1"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3rpBEV9AEfG2woV45ZWesg" name="Eventid" featureConcept="//@domainModel/@domainElements.2"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3rpBEl9AEfG2woV45ZWesg" name="Attendeeid" featureConcept="//@domainModel/@domainElements.3"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3rpBE19AEfG2woV45ZWesg" name="Rating" featureConcept="//@domainModel/@domainElements.4"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_3rpBFF9AEfG2woV45ZWesg" name="Comment" featureConcept="//@domainModel/@domainElements.5"/>
+          </viewComponentParts>
+        </viewElements>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:IFMLAction" id="_3rkvtl9AEfG2woV45ZWesg" name="Delete Review" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.1/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="DELETE"/>
+        <parameters id="_3rkvt19AEfG2woV45ZWesg" name="id_review"/>
+        <actionEvents id="_3rkvuF9AEfG2woV45ZWesg" name="then">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_3rkvuV9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </actionEvents>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:ViewContainer" id="_3rkvwl9AEfG2woV45ZWesg" name="Add Review Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="/review/add"/>
+        <viewElements xsi:type="ext:Form" id="_3rkvw19AEfG2woV45ZWesg" name="Add Review">
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_3rkvxF9AEfG2woV45ZWesg" name="Submit">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_3rkvxV9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4"/>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="ext:SimpleField" id="_3rpBF19AEfG2woV45ZWesg" name="Eventid">
+            <annotations text="required"/>
+            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_3rpBGF9AEfG2woV45ZWesg" name="eventId"/>
+          </viewComponentParts>
+          <viewComponentParts xsi:type="ext:SimpleField" id="_3rpBGV9AEfG2woV45ZWesg" name="Attendeeid">
+            <annotations text="required"/>
+            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_3rpBGl9AEfG2woV45ZWesg" name="attendeeId"/>
+          </viewComponentParts>
+          <viewComponentParts xsi:type="ext:SimpleField" id="_3rpBG19AEfG2woV45ZWesg" name="Rating">
+            <annotations text="required"/>
+            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_3rpBHF9AEfG2woV45ZWesg" name="rating"/>
+          </viewComponentParts>
+          <viewComponentParts xsi:type="ext:SimpleField" id="_3rpBHV9AEfG2woV45ZWesg" name="Comment">
+            <annotations text="required"/>
+            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_3rpBHl9AEfG2woV45ZWesg" name="comment"/>
+          </viewComponentParts>
+        </viewElements>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:IFMLAction" id="_3rkvxl9AEfG2woV45ZWesg" name="Save Review" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="POST"/>
+        <actionEvents id="_3rkvx19AEfG2woV45ZWesg" name="then">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_3rkvyF9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </actionEvents>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:ViewContainer" id="_3rkvzV9AEfG2woV45ZWesg" name="Edit Review Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.2/@outInteractionFlows.0">
+        <annotations text="/review/:id_review/edit"/>
+        <viewElements xsi:type="ext:Form" id="_3rkvzl9AEfG2woV45ZWesg" name="Edit Review">
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_3rkv0V9AEfG2woV45ZWesg" name="Submit">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_3rkv0l9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6">
+              <parameterBindingGroup id="_3rkv019AEfG2woV45ZWesg">
+                <parameterBindings id="_3rkv1F9AEfG2woV45ZWesg" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="core:DataBinding" id="_3rkvz19AEfG2woV45ZWesg" name="Review Data" uniformResourceIdentifier="call/review/detail">
+            <parameters id="_3rkv0F9AEfG2woV45ZWesg" name="id_review" direction="inout"/>
+            <subViewComponentParts xsi:type="ext:SimpleField" id="_3rpBJV9AEfG2woV45ZWesg" name="Rating">
+              <annotations text="required"/>
+              <subViewComponentParts xsi:type="ext:IFMLSlot" id="_3rpBJl9AEfG2woV45ZWesg" name="rating"/>
+            </subViewComponentParts>
+            <subViewComponentParts xsi:type="ext:SimpleField" id="_3rpBJ19AEfG2woV45ZWesg" name="Comment">
+              <annotations text="required"/>
+              <subViewComponentParts xsi:type="ext:IFMLSlot" id="_3rpBKF9AEfG2woV45ZWesg" name="comment"/>
+            </subViewComponentParts>
+          </viewComponentParts>
+        </viewElements>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:IFMLAction" id="_3rkv1V9AEfG2woV45ZWesg" name="Update Review" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="PUT"/>
+        <parameters id="_3rkv1l9AEfG2woV45ZWesg" name="id_review"/>
+        <actionEvents id="_3rkv119AEfG2woV45ZWesg" name="then">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_3rkv2F9AEfG2woV45ZWesg" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </actionEvents>
+      </interactionFlowModelElement>
+    </interactionFlowModelElements>
+  </interactionFlowModel>
+  <domainModel id="_3rkvol9AEfG2woV45ZWesg">
+    <domainElements xsi:type="core:UMLDomainConcept" id="_3rpoIF9AEfG2woV45ZWesg" name="ReviewImpl">
+      <classifier xsi:type="uml:Class" href="uml-dop.uml#_1Dhk0EiCEfGJlqplkR1iEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3rlWsV9AEfG2woV45ZWesg" name="reviewId">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#__pA80EiCEfGJlqplkR1iEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3rlWs19AEfG2woV45ZWesg" name="eventId">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_rgXXEEiDEfGJlqplkR1iEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3rlWtV9AEfG2woV45ZWesg" name="attendeeId">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_4k49UEiDEfGJlqplkR1iEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3rlWt19AEfG2woV45ZWesg" name="rating">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_-pAb4EiDEfGJlqplkR1iEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_3rlWuV9AEfG2woV45ZWesg" name="comment">
+      <structuralFeature xsi:type="uml:Property" href="uml-dop.uml#_DyL8MEiEEfGJlqplkR1iEg"/>
+    </domainElements>
+  </domainModel>
+</core:IFMLModel>
